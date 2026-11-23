@@ -1,0 +1,9 @@
+{
+  "$schema": "https://schemas.wp.org/wp/6.6/theme.json",
+  "version": 3,
+  "title": "Editorial Serif",
+  "styles": {
+    "elements": { "heading": { "typography": { "fontFamily": "var(--wp--preset--font-family--prata)", "fontWeight": "400", "letterSpacing": "-0.025em", "lineHeight": "1.18" } } },
+    "blocks": { "core/post-title": { "typography": { "fontFamily": "var(--wp--preset--font-family--prata)", "fontWeight": "400", "letterSpacing": "-0.025em" } } }
+  }
+}

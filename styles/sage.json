@@ -1,0 +1,17 @@
+{
+  "$schema": "https://schemas.wp.org/wp/6.6/theme.json",
+  "version": 3,
+  "title": "Sage",
+  "settings": { "color": { "palette": [
+    { "slug": "paper", "color": "#f5f8f4", "name": "Sage paper" },
+    { "slug": "surface", "color": "#ffffff", "name": "Surface" },
+    { "slug": "ink", "color": "#243b31", "name": "Forest ink" },
+    { "slug": "muted", "color": "#52645a", "name": "Sage muted" },
+    { "slug": "line", "color": "#d1ded5", "name": "Sage line" },
+    { "slug": "soft", "color": "#e6efe8", "name": "Sage soft" },
+    { "slug": "accent", "color": "#356f53", "name": "Sage accent" },
+    { "slug": "accent-soft", "color": "#dceade", "name": "Sage mist" },
+    { "slug": "night", "color": "#243b31", "name": "Forest" },
+    { "slug": "night-text", "color": "#f4f8f3", "name": "Forest text" }
+  ] } }
+}

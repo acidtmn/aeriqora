@@ -1,0 +1,1311 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Aeriqora 2.3.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/aeriqora\n"
+"Last-Translator: Kirill Aleksandrov\n"
+"Language-Team: Russian\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: 2026-11-11 14:00+0500\n"
+"X-Generator: Aeriqora local build\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+msgid "https://kodalexandrova.ru/"
+msgstr "https://kodalexandrova.ru/"
+
+msgid "https://kodalexandrova.ru/products/aeriqora"
+msgstr "https://kodalexandrova.ru/products/aeriqora"
+
+msgid "Aeriqora"
+msgstr "Aeriqora"
+
+msgid "A spacious block theme for studios, businesses and editorial sites. Global Styles, local fonts and patterns."
+msgstr "Просторная блок-тема для студий, вдумчивого бизнеса и редакционных сайтов. Глобальные стили, локальные шрифты и паттерны."
+
+msgid "Kirill Aleksandrov"
+msgstr "Kirill Aleksandrov"
+
+msgid "Aeriqora — Page sections"
+msgstr "Aeriqora — Секции страниц"
+
+msgid "Aeriqora — Full pages"
+msgstr "Aeriqora — Готовые страницы"
+
+msgid "Back to top"
+msgstr "Наверх"
+
+msgid "Aeriqora: Back to top"
+msgstr "Aeriqora: Кнопка «Наверх»"
+
+msgid "The circular indicator fills as visitors scroll. Colors follow your Global Styles. The button is keyboard accessible and respects reduced-motion preferences."
+msgstr "Круговой индикатор заполняется по мере прокрутки. Цвета наследуются из глобальных стилей. Кнопка доступна с клавиатуры и учитывает настройку уменьшенного движения."
+
+msgid "Enable back-to-top button"
+msgstr "Включить кнопку «Наверх»"
+
+msgid "Button style"
+msgstr "Стиль кнопки"
+
+msgid "Filled"
+msgstr "С заливкой"
+
+msgid "Outline"
+msgstr "Контурная"
+
+msgid "Minimal"
+msgstr "Минимальная"
+
+msgid "Button shape"
+msgstr "Форма кнопки"
+
+msgid "Circle"
+msgstr "Круг"
+
+msgid "Rounded square"
+msgstr "Скруглённый квадрат"
+
+msgid "Button size"
+msgstr "Размер кнопки"
+
+msgid "Compact — 44 px"
+msgstr "Компактная — 44 px"
+
+msgid "Medium — 52 px"
+msgstr "Средняя — 52 px"
+
+msgid "Large — 60 px"
+msgstr "Большая — 60 px"
+
+msgid "Screen position"
+msgstr "Положение на экране"
+
+msgid "Bottom right"
+msgstr "Справа внизу"
+
+msgid "Bottom left"
+msgstr "Слева внизу"
+
+msgid "Show after scrolling (pixels)"
+msgstr "Показывать после прокрутки (пикселей)"
+
+msgid "Choose a value from 0 to 10000. The button always remains hidden on a page without a scrollbar."
+msgstr "Укажите значение от 0 до 10000. На странице без полосы прокрутки кнопка всегда скрыта."
+
+msgid "Accessible button label"
+msgstr "Доступная подпись кнопки"
+
+msgid "Used by screen readers and as a tooltip; up to 80 characters."
+msgstr "Используется программами чтения с экрана и как подсказка; не более 80 символов."
+
+msgid "Design and layout"
+msgstr "Дизайн и макет"
+
+msgid "Header"
+msgstr "Шапка"
+
+msgid "Homepage sections"
+msgstr "Секции главной страницы"
+
+msgid "Single posts"
+msgstr "Страница записи"
+
+msgid "Blog, archives and search"
+msgstr "Блог, архивы и поиск"
+
+msgid "Footer"
+msgstr "Подвал"
+
+msgid "Comments"
+msgstr "Комментарии"
+
+msgid "Aeriqora — Theme settings"
+msgstr "Aeriqora — настройки темы"
+
+msgid "Layout, site sections, posts and discussions. Changes use the native live preview and are saved only when you click Publish."
+msgstr "Макет, секции сайта, записи и обсуждения. Изменения доступны в штатном предпросмотре и сохраняются только после нажатия кнопки «Опубликовать»."
+
+msgid "Choose a color palette, typography and base widths. Global Styles provides detailed control over individual colors, sizes, spacing and blocks."
+msgstr "Выберите цветовую палитру, типографику и базовую ширину. В глобальных стилях доступна детальная настройка отдельных цветов, размеров, отступов и блоков."
+
+msgid "Control the site header. Edit the logo, title and navigation with the native Site Editor."
+msgstr "Управление шапкой сайта. Логотип, название и навигация редактируются в штатном редакторе сайта."
+
+msgid "Show or hide sections of the bundled Studio home composition. Their text and images remain editable blocks."
+msgstr "Показывайте или скрывайте секции готовой композиции главной страницы. Текст и изображения остаются редактируемыми блоками."
+
+msgid "Choose which information appears on individual post pages."
+msgstr "Выберите информацию, которая отображается на страницах отдельных записей."
+
+msgid "Reading and discovery"
+msgstr "Чтение и вовлечение"
+
+msgid "Tune reading aids, related articles and the author card below an article. Every element remains an editable block."
+msgstr "Настройте помощники чтения, похожие статьи и карточку автора под записью. Все элементы остаются редактируемыми блоками."
+
+msgid "These settings apply to the blog index, category, tag, date, author and search results templates."
+msgstr "Настройки применяются к ленте блога, рубрикам, меткам, архивам по датам и авторам, а также к результатам поиска."
+
+msgid "Control the footer columns and its bottom bar. Edit their content in the Site Editor."
+msgstr "Управление колонками и нижней строкой подвала. Их содержимое редактируется в редакторе сайта."
+
+msgid "Adjust the discussion presentation. Comment permissions and threading remain in Settings → Discussion."
+msgstr "Настройте оформление обсуждений. Разрешения и древовидность комментариев находятся в разделе «Настройки → Обсуждение»."
+
+msgid "Color palette"
+msgstr "Цветовая палитра"
+
+msgid "Default — Global Styles"
+msgstr "По умолчанию — как в глобальных стилях"
+
+msgid "Air — light and cobalt"
+msgstr "Air — светлый фон и кобальт"
+
+msgid "Night Air — dark and luminous"
+msgstr "Night Air — тёмный фон и светлые акценты"
+
+msgid "Sage — calm green"
+msgstr "Sage — спокойный зелёный"
+
+msgid "Porcelain & Clay — warm neutrals"
+msgstr "Porcelain & Clay — тёплые натуральные оттенки"
+
+msgid "The palette applies to the entire site, including buttons and comments. An explicit choice takes precedence over matching Global Styles values."
+msgstr "Палитра применяется ко всему сайту, включая кнопки и комментарии. Выбранный здесь вариант имеет приоритет над соответствующими значениями глобальных стилей."
+
+msgid "Typography"
+msgstr "Типографика"
+
+msgid "Manrope — modern sans"
+msgstr "Manrope — современный гротеск"
+
+msgid "Prata headings + Manrope text"
+msgstr "Заголовки Prata + текст Manrope"
+
+msgid "System Sans — fast and native"
+msgstr "System Sans — быстрый системный гротеск"
+
+msgid "Georgia headings + System Serif text"
+msgstr "Заголовки Georgia + системный serif"
+
+msgid "Fonts for body text and headings can be combined with any color palette."
+msgstr "Шрифты основного текста и заголовков можно сочетать с любой цветовой палитрой."
+
+msgid "Detailed colors and fonts"
+msgstr "Детальная настройка цветов и шрифтов"
+
+msgid "Customize individual colors, font sizes and spacing in the native Global Styles interface."
+msgstr "Настройте отдельные цвета, размеры шрифта и отступы в штатном интерфейсе глобальных стилей."
+
+msgid "Open Global Styles"
+msgstr "Открыть глобальные стили"
+
+msgid "Content width"
+msgstr "Ширина контента"
+
+msgid "Narrow — 680 px"
+msgstr "Узкая — 680 px"
+
+msgid "Standard — 760 px"
+msgstr "Стандартная — 760 px"
+
+msgid "Spacious — 840 px"
+msgstr "Просторная — 840 px"
+
+msgid "The reading width for articles and constrained content."
+msgstr "Ширина области чтения статей и содержимого с ограниченной шириной."
+
+msgid "Wide layout width"
+msgstr "Ширина широкого макета"
+
+msgid "Used by wide sections, the header and the footer. The layout stays fluid on smaller screens."
+msgstr "Используется широкими секциями, шапкой и подвалом. На небольших экранах макет остаётся адаптивным."
+
+msgid "Header content"
+msgstr "Содержимое шапки"
+
+msgid "Change the logo, site title, menu and call-to-action text using blocks."
+msgstr "Измените логотип, название сайта, меню и текст кнопки с помощью блоков."
+
+msgid "Edit header blocks"
+msgstr "Редактировать блоки шапки"
+
+msgid "Sticky header"
+msgstr "Закрепить шапку"
+
+msgid "Keep the header at the top while scrolling."
+msgstr "Оставлять шапку вверху экрана при прокрутке."
+
+msgid "Compact header height"
+msgstr "Компактная высота шапки"
+
+msgid "Show header bottom border"
+msgstr "Показывать нижнюю границу шапки"
+
+msgid "Show header call-to-action"
+msgstr "Показывать кнопку в шапке"
+
+msgid "The button is automatically hidden on narrow screens to preserve room for navigation."
+msgstr "На узких экранах кнопка автоматически скрывается, чтобы оставить место для навигации."
+
+msgid "Search icon in the header"
+msgstr "Иконка поиска в шапке"
+
+msgid "Opens a compact search field under the header. The search form, results template and the 404 search block stay editable in the Site Editor."
+msgstr "Открывает компактное поле поиска под шапкой. Форма поиска, шаблон результатов и блок поиска на странице 404 остаются редактируемыми в редакторе сайта."
+
+msgid "Hero introduction"
+msgstr "Первый экран"
+
+msgid "Services"
+msgstr "Услуги"
+
+msgid "Selected projects"
+msgstr "Избранные проекты"
+
+msgid "Working process"
+msgstr "Процесс работы"
+
+msgid "Testimonial"
+msgstr "Отзыв клиента"
+
+msgid "Latest journal entries"
+msgstr "Последние записи журнала"
+
+msgid "Call to action"
+msgstr "Призыв к действию"
+
+msgid "Number of latest posts"
+msgstr "Количество последних записей"
+
+msgid "Section content"
+msgstr "Содержимое секций"
+
+msgid "Open the homepage to edit, reorder or replace the content of its blocks."
+msgstr "Откройте главную страницу, чтобы изменить, переставить или заменить содержимое её блоков."
+
+msgid "Edit homepage"
+msgstr "Редактировать главную"
+
+msgid "Featured image"
+msgstr "Изображение записи"
+
+msgid "Categories"
+msgstr "Рубрики"
+
+msgid "Author name"
+msgstr "Имя автора"
+
+msgid "Publication date"
+msgstr "Дата публикации"
+
+msgid "Tags"
+msgstr "Метки"
+
+msgid "Previous and next post links"
+msgstr "Ссылки на предыдущую и следующую записи"
+
+msgid "Comments and comment form"
+msgstr "Комментарии и форма комментирования"
+
+msgid "Previous and next post style"
+msgstr "Оформление ссылок «предыдущая/следующая запись»"
+
+msgid "Navigation cards"
+msgstr "Карточки навигации"
+
+msgid "Minimal text links"
+msgstr "Минимальные текстовые ссылки"
+
+msgid "The card style shows the direction, article title and an arrow. The minimal style keeps a single quiet line."
+msgstr "Карточки показывают направление, заголовок статьи и стрелку. Минимальный стиль оставляет одну спокойную строку."
+
+msgid "Related posts"
+msgstr "Похожие записи"
+
+msgid "Shows articles from the same category, then from the same tags, and finally the latest articles. The section disappears when nothing matches."
+msgstr "Показывает статьи из той же рубрики, затем с теми же метками, а если ничего не нашлось — последние записи. Пустая секция скрывается."
+
+msgid "Related posts count"
+msgstr "Количество похожих записей"
+
+msgid "Related posts heading"
+msgstr "Заголовок похожих записей"
+
+msgid "Leave empty to keep the heading edited in the template, or type a custom heading. The change applies only after you save it."
+msgstr "Оставьте пустым, чтобы использовать заголовок из шаблона, или введите свой. Значение применится только после сохранения."
+
+msgid "Author card below the article"
+msgstr "Карточка автора под записью"
+
+msgid "Author biography in the card"
+msgstr "Биография автора в карточке"
+
+msgid "The biography comes from Users → Profile. It is hidden automatically when the field is empty."
+msgstr "Биография берётся из раздела «Пользователи → Профиль» и скрывается автоматически, если поле пустое."
+
+msgid "Estimated reading time"
+msgstr "Примерное время чтения"
+
+msgid "Calculated from the article text at an average reading pace."
+msgstr "Рассчитывается по тексту статьи при среднем темпе чтения."
+
+msgid "Reading progress bar"
+msgstr "Индикатор прогресса чтения"
+
+msgid "A thin line under the header fills as the visitor reads. It respects reduced-motion preferences and stays out of print."
+msgstr "Тонкая линия под шапкой заполняется по мере чтения. Уважает настройку уменьшенного движения и не попадает в печать."
+
+msgid "Post list layout"
+msgstr "Макет списка записей"
+
+msgid "Cards grid"
+msgstr "Сетка карточек"
+
+msgid "Editorial list"
+msgstr "Журнальный список"
+
+msgid "Grid columns"
+msgstr "Колонки сетки"
+
+msgid "Used when Cards grid is selected. Small screens use fewer columns automatically."
+msgstr "Используется при выборе сетки карточек. На небольших экранах колонок автоматически становится меньше."
+
+msgid "Posts per page"
+msgstr "Записей на страницу"
+
+msgid "Pagination style"
+msgstr "Оформление пагинации"
+
+msgid "Previous and next arrows"
+msgstr "Стрелки «назад/вперёд»"
+
+msgid "Numbered pages"
+msgstr "Номера страниц"
+
+msgid "Numbered pages show the current page and its neighbours, with keyboard-friendly links."
+msgstr "Номера показывают текущую страницу и соседние, ссылки удобны для клавиатуры."
+
+msgid "Featured images"
+msgstr "Изображения записей"
+
+msgid "Publication dates"
+msgstr "Даты публикации"
+
+msgid "Category labels on cards"
+msgstr "Рубрики на карточках"
+
+msgid "Shows the first category of each entry as a small pill above its title."
+msgstr "Показывает первую рубрику записи небольшой плашкой над заголовком."
+
+msgid "Post excerpts"
+msgstr "Отрывки записей"
+
+msgid "Footer content"
+msgstr "Содержимое подвала"
+
+msgid "Edit the description, navigation, contact details and bottom links with blocks."
+msgstr "Редактируйте описание, навигацию, контактные данные и нижние ссылки с помощью блоков."
+
+msgid "Edit footer blocks"
+msgstr "Редактировать блоки подвала"
+
+msgid "Site title and description"
+msgstr "Название и описание сайта"
+
+msgid "Footer navigation"
+msgstr "Навигация в подвале"
+
+msgid "Contact column"
+msgstr "Колонка контактов"
+
+msgid "Copyright and privacy links"
+msgstr "Копирайт и ссылка на конфиденциальность"
+
+msgid "Compact footer spacing"
+msgstr "Компактные отступы подвала"
+
+msgid "Comment appearance"
+msgstr "Оформление комментариев"
+
+msgid "Cards"
+msgstr "Карточки"
+
+msgid "Minimal list"
+msgstr "Минималистичный список"
+
+msgid "Comment author avatars"
+msgstr "Аватары авторов комментариев"
+
+msgid "Avatar display must also be enabled in Settings → Discussion."
+msgstr "Отображение аватаров также должно быть включено в разделе «Настройки → Обсуждение»."
+
+msgid "Comment dates"
+msgstr "Даты комментариев"
+
+msgid "Discussion permissions"
+msgstr "Разрешения для обсуждений"
+
+msgid "Enable or close comments, configure threading, moderation and avatars using WordPress settings."
+msgstr "Включайте или закрывайте комментарии, настраивайте древовидность, модерацию и аватары в настройках WordPress."
+
+msgid "Open Discussion settings"
+msgstr "Открыть настройки обсуждения"
+
+msgid "Nord — a quieter kind of stay"
+msgstr "Nord — тишина как часть гостеприимства"
+
+msgid "Hospitality · Strategy, identity, website"
+msgstr "Гостеприимство · Стратегия, айдентика, сайт"
+
+msgid "Nord identity: a modular blue and cream architectural composition"
+msgstr "Айдентика Nord: модульная композиция в синих и кремовых тонах"
+
+msgid "Forma — everyday objects, reconsidered"
+msgstr "Forma — новый взгляд на повседневные вещи"
+
+msgid "Product · Identity, art direction, digital"
+msgstr "Продукт · Айдентика, арт-дирекшн, digital"
+
+msgid "Forma identity: sculptural terracotta shapes and editorial typography"
+msgstr "Айдентика Forma: терракотовые формы и журнальная типографика"
+
+msgid "Kile — local food, shared further"
+msgstr "Kile — локальные продукты для большого сообщества"
+
+msgid "Community · Brand platform, website"
+msgstr "Сообщество · Платформа бренда, сайт"
+
+msgid "Kile identity: green organic lines and a warm circular motif"
+msgstr "Айдентика Kile: зелёные природные линии и тёплый круглый мотив"
+
+msgid "Previous page"
+msgstr "Предыдущая страница"
+
+msgid "Next page"
+msgstr "Следующая страница"
+
+msgid "Pagination"
+msgstr "Пагинация"
+
+msgid "1 min read"
+msgstr "1 мин чтения"
+
+msgid "%s min read"
+msgstr "%s мин чтения"
+
+msgctxt "Pattern title"
+msgid "Studio about page"
+msgstr "Страница о студии"
+
+msgctxt "Pattern description"
+msgid "A full about page with principles, an introduction and an invitation."
+msgstr "Полная страница о студии с принципами, представлением и приглашением."
+
+msgid "An abstract studio landscape of intersecting open spaces"
+msgstr "Абстрактный пейзаж из пересекающихся открытых пространств"
+
+msgid "Room for different points of view."
+msgstr "Пространство для разных точек зрения."
+
+msgid "Our studio began with a simple frustration: good ideas were getting lost beneath noise, unnecessary process and design that asked for too much attention. We wanted to build a different kind of practice."
+msgstr "Студия началась с простого наблюдения: хорошие идеи тонут в шуме, лишних процессах и дизайне, который требует слишком много внимания. Мы решили работать иначе."
+
+msgid "Today we work with cultural organisations, independent businesses and teams making positive change. Our size lets us stay close to the work, while a trusted network adds specialist skills when a project truly needs them."
+msgstr "Сегодня мы работаем с культурными организациями, независимым бизнесом и командами, создающими позитивные перемены. Остаёмся близко к проекту и привлекаем проверенных специалистов только там, где они действительно нужны."
+
+msgid "We care about clarity, longevity and the experience of the people who will use what we make. That includes the client team, too."
+msgstr "Нам важны ясность, долговечность и опыт людей, которые будут пользоваться результатом. В том числе — опыт вашей команды."
+
+msgid "Our working principles"
+msgstr "Принципы работы"
+
+msgid "Less, but meaningful"
+msgstr "Меньше, но осмысленнее"
+
+msgid "We remove distractions before adding decoration. Every element should have a reason to be here."
+msgstr "Сначала убираем лишнее, потом добавляем детали. У каждого элемента должна быть причина существовать."
+
+msgid "Open by default"
+msgstr "Открытость по умолчанию"
+
+msgid "We share thinking early, explain trade-offs and welcome a well-argued change of direction."
+msgstr "Делимся идеями заранее, объясняем компромиссы и открыты к аргументированной смене направления."
+
+msgid "Made to keep working"
+msgstr "Создано для долгой работы"
+
+msgid "A launch is a beginning. We leave you with a flexible system, not a fragile snapshot."
+msgstr "Запуск — только начало. Вы получаете гибкую систему, а не хрупкий снимок."
+
+msgctxt "Pattern title"
+msgid "Author card"
+msgstr "Карточка автора"
+
+msgid "About the author"
+msgstr "Об авторе"
+
+msgctxt "Pattern title"
+msgid "Calm call to action"
+msgstr "Спокойный призыв к действию"
+
+msgctxt "Pattern description"
+msgid "A useful invitation to start a conversation, not a sales countdown."
+msgstr "Полезное приглашение к разговору без давления и счётчиков."
+
+msgid "Call to action section"
+msgstr "Секция призыва к действию"
+
+msgid "Have something in mind?"
+msgstr "Есть идея?"
+
+msgid "Let’s give it some space."
+msgstr "Дадим ей пространство."
+
+msgid "Tell us where you are and where you’d like to go. We’ll reply with useful questions, not a generic pitch."
+msgstr "Расскажите, где вы сейчас и куда хотите прийти. Мы ответим полезными вопросами, а не шаблонной презентацией."
+
+msgid "Start a conversation"
+msgstr "Начать разговор"
+
+msgctxt "Pattern title"
+msgid "Comments and discussion"
+msgstr "Комментарии и обсуждение"
+
+msgctxt "Pattern title"
+msgid "Contact without a plugin"
+msgstr "Контакты без плагина"
+
+msgctxt "Pattern description"
+msgid "A clear contact page with an email link and expectations for a first conversation."
+msgstr "Понятная страница контактов с почтой и ожиданиями от первого разговора."
+
+msgid "A good project can start with hello."
+msgstr "Хороший проект может начаться с «здравствуйте»."
+
+msgid "Share a little about your idea, your timing and what’s getting in the way. We’ll get back to you within two working days."
+msgstr "Расскажите немного об идее, сроках и текущих сложностях. Ответим в течение двух рабочих дней."
+
+msgid "Useful things to include"
+msgstr "Что полезно указать"
+
+msgid "What are you making or changing?"
+msgstr "Что вы создаёте или меняете?"
+
+msgid "Who needs it, and what should it help them do?"
+msgstr "Кому это нужно и какую задачу должно решить?"
+
+msgid "Is there a launch date or important milestone?"
+msgstr "Есть ли дата запуска или важный этап?"
+
+msgid "What budget range have you set aside?"
+msgstr "Какой диапазон бюджета вы заложили?"
+
+msgid "Not sure about all the answers yet? That’s fine. We can figure them out together."
+msgstr "Пока нет всех ответов? Ничего страшного — разберёмся вместе."
+
+msgctxt "Pattern title"
+msgid "FAQ"
+msgstr "Вопросы и ответы"
+
+msgctxt "Pattern description"
+msgid "A question and answer section built with the native Details block."
+msgstr "Раздел вопросов и ответов на нативном блоке Details."
+
+msgid "Questions, answered."
+msgstr "Ответы на вопросы."
+
+msgid "How does a project start?"
+msgstr "Как начинается проект?"
+
+msgid "With a short conversation about your goals, your timing and what is getting in the way. From that conversation we agree on a concrete first step."
+msgstr "С короткого разговора о ваших целях, сроках и о том, что мешает. После разговора мы договариваемся о конкретном первом шаге."
+
+msgid "How long does a typical project take?"
+msgstr "Сколько обычно длится проект?"
+
+msgid "It depends on the scope. We agree on the stages and the time each one needs before the work starts, so the plan is clear from the beginning."
+msgstr "Зависит от объёма. До начала работы мы договариваемся об этапах и о времени, которое нужен каждый из них, поэтому план ясен с самого начала."
+
+msgid "Do you work with existing brands and websites?"
+msgstr "Работаете ли вы с готовыми брендами и сайтами?"
+
+msgid "Yes. We often start from what already works and refine the system, the message and the digital product around it."
+msgstr "Да. Часто мы начинаем с того, что уже работает, и развиваем систему, сообщение и цифровой продукт вокруг него."
+
+msgid "What happens after the launch?"
+msgstr "Что происходит после запуска?"
+
+msgid "You keep the system, the documentation and the ability to continue without us. If you want a partner for the next stage, we can arrange it."
+msgstr "У вас остаются система, документация и возможность продолжать без нас. Если на следующем этапе нужен партнёр, мы можем это обсудить."
+
+msgctxt "Pattern title"
+msgid "Air footer"
+msgstr "Подвал Air"
+
+msgid "Ideas need room. We make it."
+msgstr "Идеям нужно пространство. Мы его создаём."
+
+msgid "Explore"
+msgstr "Навигация"
+
+msgid "Get in touch"
+msgstr "Связаться"
+
+msgid "Write to us"
+msgstr "Напишите нам"
+
+msgid "Yekaterinburg · Working worldwide"
+msgstr "Екатеринбург · Работаем по всему миру"
+
+msgid "Your studio. Built with WordPress."
+msgstr "Ваша студия. Создано на WordPress."
+
+msgid "Privacy"
+msgstr "Конфиденциальность"
+
+msgctxt "Pattern title"
+msgid "Air header"
+msgstr "Шапка Air"
+
+msgid "Search"
+msgstr "Поиск"
+
+msgid "Search the site…"
+msgstr "Поиск по сайту…"
+
+msgid "Let’s talk"
+msgstr "Обсудить проект"
+
+msgctxt "Pattern title"
+msgid "Air hero"
+msgstr "Первый экран Air"
+
+msgctxt "Pattern description"
+msgid "A spacious editorial introduction with an original geometric illustration."
+msgstr "Просторное редакционное представление с авторской геометрической иллюстрацией."
+
+msgid "Hero section"
+msgstr "Первый экран"
+
+msgid "Independent design studio"
+msgstr "Независимая дизайн-студия"
+
+msgid "We shape clear brands and digital experiences for people building a more thoughtful world."
+msgstr "Создаём ясные бренды и цифровые продукты для тех, кто делает мир осмысленнее."
+
+msgid "Explore our work"
+msgstr "Смотреть проекты"
+
+msgid "Meet the studio"
+msgstr "Познакомиться со студией"
+
+msgid "Abstract composition of airy spaces, soft light and cobalt forms"
+msgstr "Абстрактная композиция из светлых пространств и кобальтовых форм"
+
+msgid "Strategy · Identity · Digital"
+msgstr "Стратегия · Айдентика · Digital"
+
+msgid "Small team. Senior attention. Lasting partnerships."
+msgstr "Небольшая команда. Внимание к деталям. Долгие партнёрства."
+
+msgctxt "Pattern title"
+msgid "Studio home"
+msgstr "Главная студии"
+
+msgctxt "Pattern description"
+msgid "A complete studio homepage with an introduction, services, selected work, process and journal."
+msgstr "Полная главная страница студии с представлением, услугами, проектами, процессом и журналом."
+
+msgctxt "Pattern title"
+msgid "Journal introduction"
+msgstr "Введение журнала"
+
+msgid "Journal"
+msgstr "Журнал"
+
+msgid "Ideas in progress."
+msgstr "Идеи в процессе."
+
+msgid "Notes on design, collaboration and making digital things a little more human."
+msgstr "О дизайне, сотрудничестве и цифровых продуктах, в которых больше человечного."
+
+msgctxt "Pattern title"
+msgid "Latest journal entries"
+msgstr "Последние записи журнала"
+
+msgctxt "Pattern description"
+msgid "A three-column query of recent posts with images and excerpts."
+msgstr "Три колонки последних записей с изображениями и анонсами."
+
+msgid "Journal section"
+msgstr "Секция журнала"
+
+msgid "Notes from the studio."
+msgstr "Заметки из студии."
+
+msgid "Visit the journal"
+msgstr "Читать журнал"
+
+msgid "Read article"
+msgstr "Читать заметку"
+
+msgctxt "Pattern title"
+msgid "No results"
+msgstr "Ничего не найдено"
+
+msgid "Nothing here just yet."
+msgstr "Здесь пока ничего нет."
+
+msgid "Try a different search or explore the latest entries in the journal."
+msgstr "Попробуйте другой запрос или посмотрите последние материалы журнала."
+
+msgid "Browse the journal"
+msgstr "Смотреть журнал"
+
+msgctxt "Pattern title"
+msgid "Page not found"
+msgstr "Страница не найдена"
+
+msgid "A little too much space."
+msgstr "Здесь слишком много пространства."
+
+msgid "The page you’re looking for has moved or no longer exists. Try a search, or return to the beginning."
+msgstr "Нужная страница переехала или больше не существует. Попробуйте поиск или вернитесь на главную."
+
+msgid "Back to the homepage"
+msgstr "Вернуться на главную"
+
+msgctxt "Pattern title"
+msgid "Page introduction"
+msgstr "Введение страницы"
+
+msgctxt "Pattern description"
+msgid "An editorial title and short introduction for any page."
+msgstr "Редакционный заголовок и короткое введение для любой страницы."
+
+msgid "A little about us"
+msgstr "Немного о нас"
+
+msgid "Small by design. Curious by nature."
+msgstr "Небольшие по замыслу. Любопытные по натуре."
+
+msgid "We’re a close-knit team of designers and strategists who believe the best work starts with paying attention."
+msgstr "Мы сплочённая команда дизайнеров и стратегов. Считаем, что лучшая работа начинается с умения слушать."
+
+msgctxt "Pattern title"
+msgid "Pricing"
+msgstr "Прайс"
+
+msgctxt "Pattern description"
+msgid "Three pricing plans with native columns, text and buttons."
+msgstr "Три тарифа на нативных колонках, тексте и кнопках."
+
+msgid "Ways to work together."
+msgstr "Форматы работы."
+
+msgid "Consulting"
+msgstr "Консультации"
+
+msgid "From €2,400"
+msgstr "От 2 400 €"
+
+msgid "A focused review of what exists, a clear list of what to improve and the order in which to do it."
+msgstr "Точечный разбор того, что уже есть, понятный список того, что стоит улучшить, и порядок работы."
+
+msgid "Book a consultation"
+msgstr "Записаться на консультацию"
+
+msgid "Most chosen"
+msgstr "Чаще всего выбирают"
+
+msgid "Full project"
+msgstr "Полный проект"
+
+msgid "From €8,000"
+msgstr "От 8 000 €"
+
+msgid "Strategy, identity and a digital product built as one system, from the first workshop to the launch."
+msgstr "Стратегия, айдентика и цифровой продукт как единая система — от первого воркшопа до запуска."
+
+msgid "Start a project"
+msgstr "Начать проект"
+
+msgid "Support"
+msgstr "Сопровождение"
+
+msgid "From €900 / month"
+msgstr "От 900 € в месяц"
+
+msgid "A regular day of design and development work for teams that keep their system alive."
+msgstr "Регулярный день дизайнерской и разработческой работы для команд, которые держат систему в рабочем состоянии."
+
+msgid "Discuss a retainer"
+msgstr "Обсудить сопровождение"
+
+msgctxt "Pattern title"
+msgid "A clear working process"
+msgstr "Понятный процесс работы"
+
+msgctxt "Pattern description"
+msgid "A three-step collaborative process, free from exaggerated promises."
+msgstr "Три этапа совместной работы без преувеличенных обещаний."
+
+msgid "Process section"
+msgstr "Секция процесса работы"
+
+msgid "How we work"
+msgstr "Как мы работаем"
+
+msgid "Good work is a conversation."
+msgstr "Хорошая работа — это диалог."
+
+msgid "You’ll always know what we’re doing, why it matters and what we need from you. Decisions stay visible, feedback stays human."
+msgstr "Вы всегда знаете, что мы делаем, зачем это важно и что нужно от вас. Решения прозрачны, обратная связь — человечна."
+
+msgid "Listen before drawing"
+msgstr "Сначала слушаем"
+
+msgid "We talk to the people involved, understand the constraints and agree what success should look like."
+msgstr "Говорим с участниками проекта, изучаем ограничения и договариваемся, каким будет хороший результат."
+
+msgid "Explore with intent"
+msgstr "Исследуем осмысленно"
+
+msgid "We test a small number of strong directions against real content and real use cases, not empty mockups."
+msgstr "Проверяем несколько сильных направлений на реальном контенте и сценариях, а не на пустых макетах."
+
+msgid "Make it useful"
+msgstr "Делаем полезным"
+
+msgid "We document the system, build with care and give your team the confidence to carry it forward."
+msgstr "Документируем систему, бережно реализуем и помогаем вашей команде уверенно развивать её дальше."
+
+msgctxt "Pattern title"
+msgid "Project cards"
+msgstr "Карточки проектов"
+
+msgctxt "Pattern description"
+msgid "Three linked project cards that reflow in an adaptive grid. Place it under any introduction."
+msgstr "Три карточки проектов со ссылками, которые перестраиваются в адаптивной сетке. Подходят для страницы с вводным текстом."
+
+msgctxt "Pattern title"
+msgid "Selected projects"
+msgstr "Избранные проекты"
+
+msgctxt "Pattern description"
+msgid "Three project cards with original artwork and concise outcomes, introduced by a section heading."
+msgstr "Три карточки проектов с авторскими иллюстрациями и короткими результатами, с заголовком секции."
+
+msgid "Projects section"
+msgstr "Секция проектов"
+
+msgid "A few things we’ve shaped."
+msgstr "Несколько созданных нами историй."
+
+msgid "View all projects"
+msgstr "Все проекты"
+
+msgctxt "Pattern title"
+msgid "Related posts"
+msgstr "Похожие записи"
+
+msgid "Related notes"
+msgstr "Похожие заметки"
+
+msgid "No related articles yet."
+msgstr "Похожих статей пока нет."
+
+msgctxt "Pattern title"
+msgid "Three service cards"
+msgstr "Три карточки услуг"
+
+msgctxt "Pattern description"
+msgid "A balanced introduction and three clearly explained services."
+msgstr "Сбалансированное введение и три понятно описанные услуги."
+
+msgid "Services section"
+msgstr "Секция услуг"
+
+msgid "What we do"
+msgstr "Что мы делаем"
+
+msgid "Clarity at every step."
+msgstr "Ясность на каждом этапе."
+
+msgid "From the first useful question to the final considered detail, we bring strategy and design together. One team, no handoffs into the unknown."
+msgstr "От первого важного вопроса до последней детали соединяем стратегию и дизайн. Одна команда — без передачи работы в неизвестность."
+
+msgid "Discover"
+msgstr "Исследуем"
+
+msgid "Strategy & direction"
+msgstr "Стратегия и направление"
+
+msgid "Research, positioning and a practical creative brief that aligns your team before pixels enter the picture."
+msgstr "Исследования, позиционирование и рабочий бриф, который объединяет команду до начала визуальной работы."
+
+msgid "Define"
+msgstr "Формулируем"
+
+msgid "Identity & expression"
+msgstr "Айдентика и характер"
+
+msgid "A visual and verbal language that feels unmistakably yours, with useful tools to keep it coherent as you grow."
+msgstr "Визуальный и вербальный язык, который ощущается вашим. Инструменты помогают сохранять его цельным по мере роста."
+
+msgid "Build"
+msgstr "Создаём"
+
+msgid "Digital experiences"
+msgstr "Цифровые продукты"
+
+msgid "Accessible, responsive websites that are easy to use and just as easy for your own team to edit and evolve."
+msgstr "Доступные адаптивные сайты, удобные для посетителей и понятные вашей команде в редакторе."
+
+msgctxt "Pattern title"
+msgid "Team"
+msgstr "Команда"
+
+msgctxt "Pattern description"
+msgid "A team section with names, roles and short biographies."
+msgstr "Раздел о команде с именами, ролями и короткими биографиями."
+
+msgid "The people behind the work."
+msgstr "Люди за работой."
+
+msgid "Elena Morozova"
+msgstr "Елена Морозова"
+
+msgid "Co-founder, strategy"
+msgstr "Сооснователь, стратегия"
+
+msgid "Turns a scattered set of ambitions into a plan the whole team can act on."
+msgstr "Превращает разрозненные амбиции в план, с которым может работать вся команда."
+
+msgid "Igor Danilov"
+msgstr "Игорь Данилов"
+
+msgid "Co-founder, design"
+msgstr "Сооснователь, дизайн"
+
+msgid "Builds visual systems that stay recognisable across every format and channel."
+msgstr "Создаёт визуальные системы, которые узнаваемы в любом формате и канале."
+
+msgid "Sofia Petrova"
+msgstr "София Петрова"
+
+msgid "Digital products"
+msgstr "Цифровые продукты"
+
+msgid "Designs interfaces that answer real needs and stay easy to maintain."
+msgstr "Проектирует интерфейсы, которые отвечают на реальные потребности и остаются простыми в поддержке."
+
+msgctxt "Pattern title"
+msgid "Considered testimonial"
+msgstr "Сдержанный отзыв"
+
+msgctxt "Pattern description"
+msgid "A prominent customer quote with restrained attribution."
+msgstr "Заметная цитата клиента со сдержанной подписью."
+
+msgid "Testimonial section"
+msgstr "Секция отзыва"
+
+msgid "A shared perspective"
+msgstr "Общий взгляд"
+
+msgid "“They gave us more than a new identity. They gave our team a clearer way to talk about what matters.”"
+msgstr "«Они создали не просто новую айдентику — нашей команде стало проще говорить о том, что действительно важно»."
+
+msgid "Elena Morozova — Co-founder, Kile"
+msgstr "Елена Морозова — соосновательница Kile"
+
+msgctxt "Pattern title"
+msgid "Search introduction"
+msgstr "Введение поиска"
+
+msgid "Search the journal…"
+msgstr "Поиск по журналу…"
+
+msgctxt "Color name"
+msgid "Paper"
+msgstr "Бумага"
+
+msgctxt "Color name"
+msgid "Surface"
+msgstr "Поверхность"
+
+msgctxt "Color name"
+msgid "Ink"
+msgstr "Основной текст"
+
+msgctxt "Color name"
+msgid "Muted"
+msgstr "Приглушённый"
+
+msgctxt "Color name"
+msgid "Line"
+msgstr "Линия"
+
+msgctxt "Color name"
+msgid "Soft"
+msgstr "Мягкий"
+
+msgctxt "Color name"
+msgid "Cobalt"
+msgstr "Кобальт"
+
+msgctxt "Color name"
+msgid "Cobalt mist"
+msgstr "Кобальтовая дымка"
+
+msgctxt "Color name"
+msgid "Night"
+msgstr "Ночь"
+
+msgctxt "Color name"
+msgid "Night text"
+msgstr "Текст на тёмном"
+
+msgctxt "Gradient name"
+msgid "Air"
+msgstr "Air"
+
+msgctxt "Gradient name"
+msgid "Cobalt"
+msgstr "Кобальт"
+
+msgctxt "Font size name"
+msgid "Small"
+msgstr "Маленький"
+
+msgctxt "Font size name"
+msgid "Medium"
+msgstr "Средний"
+
+msgctxt "Font size name"
+msgid "Large"
+msgstr "Большой"
+
+msgctxt "Font size name"
+msgid "Extra large"
+msgstr "Очень большой"
+
+msgctxt "Font size name"
+msgid "Display"
+msgstr "Акцидентный"
+
+msgctxt "Font family name"
+msgid "Manrope"
+msgstr "Manrope"
+
+msgctxt "Font family name"
+msgid "Prata"
+msgstr "Prata"
+
+msgctxt "Font family name"
+msgid "System Sans"
+msgstr "Системный без засечек"
+
+msgctxt "Font family name"
+msgid "System Serif"
+msgstr "Системный с засечками"
+
+msgctxt "Space size name"
+msgid "2XS"
+msgstr "2XS"
+
+msgctxt "Space size name"
+msgid "XS"
+msgstr "XS"
+
+msgctxt "Space size name"
+msgid "S"
+msgstr "S"
+
+msgctxt "Space size name"
+msgid "M"
+msgstr "M"
+
+msgctxt "Space size name"
+msgid "L"
+msgstr "L"
+
+msgctxt "Space size name"
+msgid "XL"
+msgstr "XL"
+
+msgctxt "Space size name"
+msgid "2XL"
+msgstr "2XL"
+
+msgctxt "Shadow name"
+msgid "Lift"
+msgstr "Подъём"
+
+msgctxt "Template part name"
+msgid "Header"
+msgstr "Шапка"
+
+msgctxt "Template part name"
+msgid "Footer"
+msgstr "Подвал"
+
+msgctxt "Custom template name"
+msgid "Blank — content only"
+msgstr "Пустой — только содержимое"
+
+msgctxt "Custom template name"
+msgid "Page with introduction"
+msgstr "Страница со вступлением"
+
+msgctxt "Custom template name"
+msgid "Page — wide content"
+msgstr "Страница — широкое содержимое"
+
+msgctxt "Style variation name"
+msgid "Airy section"
+msgstr "Просторная секция"
+
+msgctxt "Style variation name"
+msgid "Surface card"
+msgstr "Карточка на поверхности"
+
+msgctxt "Style variation name"
+msgid "Compact section"
+msgstr "Компактная секция"
+
+msgctxt "Style variation name"
+msgid "Contrast section"
+msgstr "Контрастная секция"
+
+msgctxt "Style variation name"
+msgid "Porcelain & Clay"
+msgstr "Фарфор и глина"
+
+msgctxt "Color name"
+msgid "Porcelain"
+msgstr "Фарфор"
+
+msgctxt "Color name"
+msgid "Earth ink"
+msgstr "Землистый текст"
+
+msgctxt "Color name"
+msgid "Earth muted"
+msgstr "Приглушённый землистый"
+
+msgctxt "Color name"
+msgid "Clay line"
+msgstr "Линия глины"
+
+msgctxt "Color name"
+msgid "Clay soft"
+msgstr "Мягкая глина"
+
+msgctxt "Color name"
+msgid "Clay accent"
+msgstr "Акцент глины"
+
+msgctxt "Color name"
+msgid "Clay mist"
+msgstr "Глиняная дымка"
+
+msgctxt "Color name"
+msgid "Earth"
+msgstr "Земля"
+
+msgctxt "Color name"
+msgid "Earth text"
+msgstr "Текст на землистом"
+
+msgctxt "Style variation name"
+msgid "Night Air"
+msgstr "Ночной воздух"
+
+msgctxt "Color name"
+msgid "Night paper"
+msgstr "Ночная бумага"
+
+msgctxt "Color name"
+msgid "Night surface"
+msgstr "Ночная поверхность"
+
+msgctxt "Color name"
+msgid "Moonlight"
+msgstr "Лунный свет"
+
+msgctxt "Color name"
+msgid "Night muted"
+msgstr "Приглушённый ночной"
+
+msgctxt "Color name"
+msgid "Night line"
+msgstr "Ночная линия"
+
+msgctxt "Color name"
+msgid "Night soft"
+msgstr "Мягкий ночной"
+
+msgctxt "Color name"
+msgid "Night cobalt"
+msgstr "Ночной кобальт"
+
+msgctxt "Color name"
+msgid "Night cobalt mist"
+msgstr "Ночная кобальтовая дымка"
+
+msgctxt "Color name"
+msgid "Deep night"
+msgstr "Глубокая ночь"
+
+msgctxt "Style variation name"
+msgid "Sage"
+msgstr "Шалфей"
+
+msgctxt "Color name"
+msgid "Sage paper"
+msgstr "Бумага шалфея"
+
+msgctxt "Color name"
+msgid "Forest ink"
+msgstr "Лесной текст"
+
+msgctxt "Color name"
+msgid "Sage muted"
+msgstr "Приглушённый шалфей"
+
+msgctxt "Color name"
+msgid "Sage line"
+msgstr "Линия шалфея"
+
+msgctxt "Color name"
+msgid "Sage soft"
+msgstr "Мягкий шалфей"
+
+msgctxt "Color name"
+msgid "Sage accent"
+msgstr "Акцент шалфея"
+
+msgctxt "Color name"
+msgid "Sage mist"
+msgstr "Дымка шалфея"
+
+msgctxt "Color name"
+msgid "Forest"
+msgstr "Лес"
+
+msgctxt "Color name"
+msgid "Forest text"
+msgstr "Текст на лесном"
+
+msgctxt "Style variation name"
+msgid "Editorial Serif"
+msgstr "Журнальная антиква"
+
+msgid "Comments: %s"
+msgstr "Комментарии: %s"
+
+msgid "Comment count on cards and articles"
+msgstr "Количество комментариев на карточках и в статьях"

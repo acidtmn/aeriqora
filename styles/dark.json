@@ -1,0 +1,18 @@
+{
+  "$schema": "https://schemas.wp.org/wp/6.6/theme.json",
+  "version": 3,
+  "title": "Night Air",
+  "settings": { "color": { "palette": [
+    { "slug": "paper", "color": "#141a29", "name": "Night paper" },
+    { "slug": "surface", "color": "#1c2537", "name": "Night surface" },
+    { "slug": "ink", "color": "#f4f6fc", "name": "Moonlight" },
+    { "slug": "muted", "color": "#b1bdd0", "name": "Night muted" },
+    { "slug": "line", "color": "#3c4960", "name": "Night line" },
+    { "slug": "soft", "color": "#232e44", "name": "Night soft" },
+    { "slug": "accent", "color": "#9bb3ff", "name": "Night cobalt" },
+    { "slug": "accent-soft", "color": "#263864", "name": "Night cobalt mist" },
+    { "slug": "night", "color": "#101623", "name": "Deep night" },
+    { "slug": "night-text", "color": "#f4f6fc", "name": "Night text" }
+  ] } },
+  "styles": { "elements": { "button": { "color": { "text": "#142039" }, ":hover": { "color": { "background": "#f4f6fc", "text": "#142039" } } } } }
+}

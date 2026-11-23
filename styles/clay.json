@@ -1,0 +1,17 @@
+{
+  "$schema": "https://schemas.wp.org/wp/6.6/theme.json",
+  "version": 3,
+  "title": "Porcelain & Clay",
+  "settings": { "color": { "palette": [
+    { "slug": "paper", "color": "#faf7f4", "name": "Porcelain" },
+    { "slug": "surface", "color": "#ffffff", "name": "Surface" },
+    { "slug": "ink", "color": "#342723", "name": "Earth ink" },
+    { "slug": "muted", "color": "#6b5b55", "name": "Earth muted" },
+    { "slug": "line", "color": "#e4d8d1", "name": "Clay line" },
+    { "slug": "soft", "color": "#f3e8e3", "name": "Clay soft" },
+    { "slug": "accent", "color": "#a34a32", "name": "Clay accent" },
+    { "slug": "accent-soft", "color": "#f2ded4", "name": "Clay mist" },
+    { "slug": "night", "color": "#342723", "name": "Earth" },
+    { "slug": "night-text", "color": "#faf7f4", "name": "Earth text" }
+  ] } }
+}

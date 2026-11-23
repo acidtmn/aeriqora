@@ -1,0 +1,1728 @@
+# Copyright (C) 2026 Kirill Aleksandrov
+# This file is distributed under the GNU General Public License v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Aeriqora 2.3.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/aeriqora\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-23T10:34:56+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: aeriqora\n"
+
+#. Theme Name of the theme
+#: style.css
+msgid "Aeriqora"
+msgstr ""
+
+#. Theme URI of the theme
+#: style.css
+msgid "https://kodalexandrova.ru/products/aeriqora"
+msgstr ""
+
+#. Description of the theme
+#: style.css
+msgid "A spacious block theme for studios, businesses and editorial sites. Global Styles, local fonts and patterns."
+msgstr ""
+
+#. Author of the theme
+#: style.css
+msgid "Kirill Aleksandrov"
+msgstr ""
+
+#. Author URI of the theme
+#: style.css
+msgid "https://kodalexandrova.ru/"
+msgstr ""
+
+#: functions.php:203
+msgid "Aeriqora — Page sections"
+msgstr ""
+
+#: functions.php:207
+msgid "Aeriqora — Full pages"
+msgstr ""
+
+#: inc/back-to-top.php:25
+msgid "Back to top"
+msgstr ""
+
+#: inc/back-to-top.php:93
+msgid "Aeriqora: Back to top"
+msgstr ""
+
+#: inc/back-to-top.php:94
+msgid "The circular indicator fills as visitors scroll. Colors follow your Global Styles. The button is keyboard accessible and respects reduced-motion preferences."
+msgstr ""
+
+#: inc/back-to-top.php:110
+msgid "Enable back-to-top button"
+msgstr ""
+
+#: inc/back-to-top.php:117
+msgid "Button style"
+msgstr ""
+
+#: inc/back-to-top.php:119
+msgid "Filled"
+msgstr ""
+
+#: inc/back-to-top.php:120
+msgid "Outline"
+msgstr ""
+
+#: inc/back-to-top.php:121
+msgid "Minimal"
+msgstr ""
+
+#: inc/back-to-top.php:125
+msgid "Button shape"
+msgstr ""
+
+#: inc/back-to-top.php:127
+msgid "Circle"
+msgstr ""
+
+#: inc/back-to-top.php:128
+msgid "Rounded square"
+msgstr ""
+
+#: inc/back-to-top.php:132
+msgid "Button size"
+msgstr ""
+
+#: inc/back-to-top.php:134
+msgid "Compact — 44 px"
+msgstr ""
+
+#: inc/back-to-top.php:135
+msgid "Medium — 52 px"
+msgstr ""
+
+#: inc/back-to-top.php:136
+msgid "Large — 60 px"
+msgstr ""
+
+#: inc/back-to-top.php:140
+msgid "Screen position"
+msgstr ""
+
+#: inc/back-to-top.php:142
+msgid "Bottom right"
+msgstr ""
+
+#: inc/back-to-top.php:143
+msgid "Bottom left"
+msgstr ""
+
+#: inc/back-to-top.php:182
+msgid "Show after scrolling (pixels)"
+msgstr ""
+
+#: inc/back-to-top.php:183
+msgid "Choose a value from 0 to 10000. The button always remains hidden on a page without a scrollbar."
+msgstr ""
+
+#: inc/back-to-top.php:201
+msgid "Accessible button label"
+msgstr ""
+
+#: inc/back-to-top.php:202
+msgid "Used by screen readers and as a tooltip; up to 80 characters."
+msgstr ""
+
+#: inc/customizer.php:178
+msgid "Aeriqora — Theme settings"
+msgstr ""
+
+#: inc/customizer.php:179
+msgid "Layout, site sections, posts and discussions. Changes use the native live preview and are saved only when you click Publish."
+msgstr ""
+
+#: inc/customizer.php:191
+msgid "Design and layout"
+msgstr ""
+
+#: inc/customizer.php:191
+msgid "Choose a color palette, typography and base widths. Global Styles provides detailed control over individual colors, sizes, spacing and blocks."
+msgstr ""
+
+#: inc/customizer.php:192
+msgid "Header"
+msgstr ""
+
+#: inc/customizer.php:192
+msgid "Control the site header. Edit the logo, title and navigation with the native Site Editor."
+msgstr ""
+
+#: inc/customizer.php:193
+msgid "Homepage sections"
+msgstr ""
+
+#: inc/customizer.php:193
+msgid "Show or hide sections of the bundled Studio home composition. Their text and images remain editable blocks."
+msgstr ""
+
+#: inc/customizer.php:194
+msgid "Single posts"
+msgstr ""
+
+#: inc/customizer.php:194
+msgid "Choose which information appears on individual post pages."
+msgstr ""
+
+#: inc/customizer.php:195
+msgid "Reading and discovery"
+msgstr ""
+
+#: inc/customizer.php:195
+msgid "Tune reading aids, related articles and the author card below an article. Every element remains an editable block."
+msgstr ""
+
+#: inc/customizer.php:196
+msgid "Blog, archives and search"
+msgstr ""
+
+#: inc/customizer.php:196
+msgid "These settings apply to the blog index, category, tag, date, author and search results templates."
+msgstr ""
+
+#: inc/customizer.php:197
+msgid "Footer"
+msgstr ""
+
+#: inc/customizer.php:197
+msgid "Control the footer columns and its bottom bar. Edit their content in the Site Editor."
+msgstr ""
+
+#: inc/customizer.php:198
+msgid "Comments"
+msgstr ""
+
+#: inc/customizer.php:198
+msgid "Adjust the discussion presentation. Comment permissions and threading remain in Settings → Discussion."
+msgstr ""
+
+#: inc/customizer.php:217
+msgid "Color palette"
+msgstr ""
+
+#: inc/customizer.php:217
+#: inc/customizer.php:218
+msgid "Default — Global Styles"
+msgstr ""
+
+#: inc/customizer.php:217
+msgid "Air — light and cobalt"
+msgstr ""
+
+#: inc/customizer.php:217
+msgid "Night Air — dark and luminous"
+msgstr ""
+
+#: inc/customizer.php:217
+msgid "Sage — calm green"
+msgstr ""
+
+#: inc/customizer.php:217
+msgid "Porcelain & Clay — warm neutrals"
+msgstr ""
+
+#: inc/customizer.php:217
+msgid "The palette applies to the entire site, including buttons and comments. An explicit choice takes precedence over matching Global Styles values."
+msgstr ""
+
+#: inc/customizer.php:218
+msgid "Typography"
+msgstr ""
+
+#: inc/customizer.php:218
+msgid "Manrope — modern sans"
+msgstr ""
+
+#: inc/customizer.php:218
+msgid "Prata headings + Manrope text"
+msgstr ""
+
+#: inc/customizer.php:218
+msgid "System Sans — fast and native"
+msgstr ""
+
+#: inc/customizer.php:218
+msgid "Georgia headings + System Serif text"
+msgstr ""
+
+#: inc/customizer.php:218
+msgid "Fonts for body text and headings can be combined with any color palette."
+msgstr ""
+
+#: inc/customizer.php:220
+msgid "Detailed colors and fonts"
+msgstr ""
+
+#: inc/customizer.php:220
+msgid "Customize individual colors, font sizes and spacing in the native Global Styles interface."
+msgstr ""
+
+#: inc/customizer.php:220
+msgid "Open Global Styles"
+msgstr ""
+
+#: inc/customizer.php:221
+msgid "Content width"
+msgstr ""
+
+#: inc/customizer.php:221
+msgid "Narrow — 680 px"
+msgstr ""
+
+#: inc/customizer.php:221
+msgid "Standard — 760 px"
+msgstr ""
+
+#: inc/customizer.php:221
+msgid "Spacious — 840 px"
+msgstr ""
+
+#: inc/customizer.php:221
+msgid "The reading width for articles and constrained content."
+msgstr ""
+
+#: inc/customizer.php:222
+msgid "Wide layout width"
+msgstr ""
+
+#: inc/customizer.php:222
+msgid "Used by wide sections, the header and the footer. The layout stays fluid on smaller screens."
+msgstr ""
+
+#: inc/customizer.php:225
+msgid "Header content"
+msgstr ""
+
+#: inc/customizer.php:225
+msgid "Change the logo, site title, menu and call-to-action text using blocks."
+msgstr ""
+
+#: inc/customizer.php:225
+msgid "Edit header blocks"
+msgstr ""
+
+#: inc/customizer.php:226
+msgid "Sticky header"
+msgstr ""
+
+#: inc/customizer.php:226
+msgid "Keep the header at the top while scrolling."
+msgstr ""
+
+#: inc/customizer.php:227
+msgid "Compact header height"
+msgstr ""
+
+#: inc/customizer.php:228
+msgid "Show header bottom border"
+msgstr ""
+
+#: inc/customizer.php:229
+msgid "Show header call-to-action"
+msgstr ""
+
+#: inc/customizer.php:229
+msgid "The button is automatically hidden on narrow screens to preserve room for navigation."
+msgstr ""
+
+#: inc/customizer.php:230
+msgid "Search icon in the header"
+msgstr ""
+
+#: inc/customizer.php:230
+msgid "Opens a compact search field under the header. The search form, results template and the 404 search block stay editable in the Site Editor."
+msgstr ""
+
+#: inc/customizer.php:233
+msgid "Hero introduction"
+msgstr ""
+
+#: inc/customizer.php:234
+msgid "Services"
+msgstr ""
+
+#: inc/customizer.php:235
+msgid "Selected projects"
+msgstr ""
+
+#: inc/customizer.php:236
+msgid "Working process"
+msgstr ""
+
+#: inc/customizer.php:237
+msgid "Testimonial"
+msgstr ""
+
+#: inc/customizer.php:238
+msgid "Latest journal entries"
+msgstr ""
+
+#: inc/customizer.php:239
+msgid "Call to action"
+msgstr ""
+
+#: inc/customizer.php:244
+msgid "Number of latest posts"
+msgstr ""
+
+#: inc/customizer.php:247
+msgid "Section content"
+msgstr ""
+
+#: inc/customizer.php:247
+msgid "Open the homepage to edit, reorder or replace the content of its blocks."
+msgstr ""
+
+#: inc/customizer.php:247
+msgid "Edit homepage"
+msgstr ""
+
+#: inc/customizer.php:250
+msgid "Featured image"
+msgstr ""
+
+#: inc/customizer.php:251
+msgid "Categories"
+msgstr ""
+
+#: inc/customizer.php:252
+msgid "Author name"
+msgstr ""
+
+#: inc/customizer.php:253
+msgid "Publication date"
+msgstr ""
+
+#: inc/customizer.php:254
+msgid "Tags"
+msgstr ""
+
+#: inc/customizer.php:255
+msgid "Previous and next post links"
+msgstr ""
+
+#: inc/customizer.php:256
+msgid "Comments and comment form"
+msgstr ""
+
+#: inc/customizer.php:262
+msgid "Previous and next post style"
+msgstr ""
+
+#: inc/customizer.php:262
+msgid "Navigation cards"
+msgstr ""
+
+#: inc/customizer.php:262
+msgid "Minimal text links"
+msgstr ""
+
+#: inc/customizer.php:262
+msgid "The card style shows the direction, article title and an arrow. The minimal style keeps a single quiet line."
+msgstr ""
+
+#: inc/customizer.php:263
+msgid "Related posts"
+msgstr ""
+
+#: inc/customizer.php:263
+msgid "Shows articles from the same category, then from the same tags, and finally the latest articles. The section disappears when nothing matches."
+msgstr ""
+
+#: inc/customizer.php:264
+msgid "Related posts count"
+msgstr ""
+
+#: inc/customizer.php:265
+msgid "Related posts heading"
+msgstr ""
+
+#: inc/customizer.php:265
+msgid "Leave empty to keep the heading edited in the template, or type a custom heading. The change applies only after you save it."
+msgstr ""
+
+#: inc/customizer.php:266
+msgid "Author card below the article"
+msgstr ""
+
+#: inc/customizer.php:267
+msgid "Author biography in the card"
+msgstr ""
+
+#: inc/customizer.php:267
+msgid "The biography comes from Users → Profile. It is hidden automatically when the field is empty."
+msgstr ""
+
+#: inc/customizer.php:268
+msgid "Estimated reading time"
+msgstr ""
+
+#: inc/customizer.php:268
+msgid "Calculated from the article text at an average reading pace."
+msgstr ""
+
+#: inc/customizer.php:269
+msgid "Reading progress bar"
+msgstr ""
+
+#: inc/customizer.php:269
+msgid "A thin line under the header fills as the visitor reads. It respects reduced-motion preferences and stays out of print."
+msgstr ""
+
+#: inc/customizer.php:271
+msgid "Post list layout"
+msgstr ""
+
+#: inc/customizer.php:271
+msgid "Cards grid"
+msgstr ""
+
+#: inc/customizer.php:271
+msgid "Editorial list"
+msgstr ""
+
+#: inc/customizer.php:272
+msgid "Grid columns"
+msgstr ""
+
+#: inc/customizer.php:272
+msgid "Used when Cards grid is selected. Small screens use fewer columns automatically."
+msgstr ""
+
+#: inc/customizer.php:273
+msgid "Posts per page"
+msgstr ""
+
+#: inc/customizer.php:274
+msgid "Pagination style"
+msgstr ""
+
+#: inc/customizer.php:274
+msgid "Previous and next arrows"
+msgstr ""
+
+#: inc/customizer.php:274
+msgid "Numbered pages"
+msgstr ""
+
+#: inc/customizer.php:274
+msgid "Numbered pages show the current page and its neighbours, with keyboard-friendly links."
+msgstr ""
+
+#: inc/customizer.php:275
+msgid "Featured images"
+msgstr ""
+
+#: inc/customizer.php:276
+msgid "Publication dates"
+msgstr ""
+
+#: inc/customizer.php:277
+msgid "Category labels on cards"
+msgstr ""
+
+#: inc/customizer.php:277
+msgid "Shows the first category of each entry as a small pill above its title."
+msgstr ""
+
+#: inc/customizer.php:278
+msgid "Post excerpts"
+msgstr ""
+
+#: inc/customizer.php:281
+msgid "Footer content"
+msgstr ""
+
+#: inc/customizer.php:281
+msgid "Edit the description, navigation, contact details and bottom links with blocks."
+msgstr ""
+
+#: inc/customizer.php:281
+msgid "Edit footer blocks"
+msgstr ""
+
+#: inc/customizer.php:282
+msgid "Site title and description"
+msgstr ""
+
+#: inc/customizer.php:283
+msgid "Footer navigation"
+msgstr ""
+
+#: inc/customizer.php:284
+msgid "Contact column"
+msgstr ""
+
+#: inc/customizer.php:285
+msgid "Copyright and privacy links"
+msgstr ""
+
+#: inc/customizer.php:286
+msgid "Compact footer spacing"
+msgstr ""
+
+#: inc/customizer.php:288
+msgid "Comment appearance"
+msgstr ""
+
+#: inc/customizer.php:288
+msgid "Cards"
+msgstr ""
+
+#: inc/customizer.php:288
+msgid "Minimal list"
+msgstr ""
+
+#: inc/customizer.php:289
+msgid "Comment author avatars"
+msgstr ""
+
+#: inc/customizer.php:289
+msgid "Avatar display must also be enabled in Settings → Discussion."
+msgstr ""
+
+#: inc/customizer.php:290
+msgid "Comment dates"
+msgstr ""
+
+#: inc/customizer.php:291
+msgid "Comment count on cards and articles"
+msgstr ""
+
+#: inc/customizer.php:292
+msgid "Discussion permissions"
+msgstr ""
+
+#: inc/customizer.php:292
+msgid "Enable or close comments, configure threading, moderation and avatars using WordPress settings."
+msgstr ""
+
+#: inc/customizer.php:292
+msgid "Open Discussion settings"
+msgstr ""
+
+#: inc/patterns.php:25
+msgid "Nord — a quieter kind of stay"
+msgstr ""
+
+#: inc/patterns.php:26
+msgid "Hospitality · Strategy, identity, website"
+msgstr ""
+
+#: inc/patterns.php:27
+msgid "Nord identity: a modular blue and cream architectural composition"
+msgstr ""
+
+#: inc/patterns.php:30
+msgid "Forma — everyday objects, reconsidered"
+msgstr ""
+
+#: inc/patterns.php:31
+msgid "Product · Identity, art direction, digital"
+msgstr ""
+
+#: inc/patterns.php:32
+msgid "Forma identity: sculptural terracotta shapes and editorial typography"
+msgstr ""
+
+#: inc/patterns.php:35
+msgid "Kile — local food, shared further"
+msgstr ""
+
+#: inc/patterns.php:36
+msgid "Community · Brand platform, website"
+msgstr ""
+
+#: inc/patterns.php:37
+msgid "Kile identity: green organic lines and a warm circular motif"
+msgstr ""
+
+#: inc/post-extras.php:208
+msgid "Previous page"
+msgstr ""
+
+#: inc/post-extras.php:209
+msgid "Next page"
+msgstr ""
+
+#: inc/post-extras.php:221
+msgid "Pagination"
+msgstr ""
+
+#: inc/post-extras.php:271
+msgid "1 min read"
+msgstr ""
+
+#. translators: %s: number of minutes.
+#: inc/post-extras.php:275
+#, php-format
+msgid "%s min read"
+msgstr ""
+
+#. translators: %s: number of comments.
+#: inc/post-extras.php:306
+#, php-format
+msgid "Comments: %s"
+msgstr ""
+
+#: patterns/about.php
+msgctxt "Pattern title"
+msgid "Studio about page"
+msgstr ""
+
+#: patterns/about.php
+msgctxt "Pattern description"
+msgid "A full about page with principles, an introduction and an invitation."
+msgstr ""
+
+#: patterns/about.php:13
+msgid "An abstract studio landscape of intersecting open spaces"
+msgstr ""
+
+#: patterns/about.php:14
+msgid "Room for different points of view."
+msgstr ""
+
+#: patterns/about.php:14
+msgid "Our studio began with a simple frustration: good ideas were getting lost beneath noise, unnecessary process and design that asked for too much attention. We wanted to build a different kind of practice."
+msgstr ""
+
+#: patterns/about.php:14
+msgid "Today we work with cultural organisations, independent businesses and teams making positive change. Our size lets us stay close to the work, while a trusted network adds specialist skills when a project truly needs them."
+msgstr ""
+
+#: patterns/about.php:14
+msgid "We care about clarity, longevity and the experience of the people who will use what we make. That includes the client team, too."
+msgstr ""
+
+#: patterns/about.php:15
+msgid "Our working principles"
+msgstr ""
+
+#: patterns/about.php:15
+msgid "Less, but meaningful"
+msgstr ""
+
+#: patterns/about.php:15
+msgid "We remove distractions before adding decoration. Every element should have a reason to be here."
+msgstr ""
+
+#: patterns/about.php:15
+msgid "Open by default"
+msgstr ""
+
+#: patterns/about.php:15
+msgid "We share thinking early, explain trade-offs and welcome a well-argued change of direction."
+msgstr ""
+
+#: patterns/about.php:15
+msgid "Made to keep working"
+msgstr ""
+
+#: patterns/about.php:15
+msgid "A launch is a beginning. We leave you with a flexible system, not a fragile snapshot."
+msgstr ""
+
+#: patterns/author-box.php
+msgctxt "Pattern title"
+msgid "Author card"
+msgstr ""
+
+#: patterns/author-box.php:19
+msgid "About the author"
+msgstr ""
+
+#: patterns/call-to-action.php
+msgctxt "Pattern title"
+msgid "Calm call to action"
+msgstr ""
+
+#: patterns/call-to-action.php
+msgctxt "Pattern description"
+msgid "A useful invitation to start a conversation, not a sales countdown."
+msgstr ""
+
+#: patterns/call-to-action.php:12
+msgid "Call to action section"
+msgstr ""
+
+#: patterns/call-to-action.php:14
+msgid "Have something in mind?"
+msgstr ""
+
+#: patterns/call-to-action.php:14
+msgid "Let’s give it some space."
+msgstr ""
+
+#: patterns/call-to-action.php:15
+msgid "Tell us where you are and where you’d like to go. We’ll reply with useful questions, not a generic pitch."
+msgstr ""
+
+#: patterns/call-to-action.php:15
+#: patterns/contact.php:12
+msgid "Start a conversation"
+msgstr ""
+
+#: patterns/comments.php
+msgctxt "Pattern title"
+msgid "Comments and discussion"
+msgstr ""
+
+#: patterns/contact.php
+msgctxt "Pattern title"
+msgid "Contact without a plugin"
+msgstr ""
+
+#: patterns/contact.php
+msgctxt "Pattern description"
+msgid "A clear contact page with an email link and expectations for a first conversation."
+msgstr ""
+
+#: patterns/contact.php:12
+msgid "A good project can start with hello."
+msgstr ""
+
+#: patterns/contact.php:12
+msgid "Share a little about your idea, your timing and what’s getting in the way. We’ll get back to you within two working days."
+msgstr ""
+
+#: patterns/contact.php:12
+msgid "Useful things to include"
+msgstr ""
+
+#: patterns/contact.php:12
+msgid "What are you making or changing?"
+msgstr ""
+
+#: patterns/contact.php:12
+msgid "Who needs it, and what should it help them do?"
+msgstr ""
+
+#: patterns/contact.php:12
+msgid "Is there a launch date or important milestone?"
+msgstr ""
+
+#: patterns/contact.php:12
+msgid "What budget range have you set aside?"
+msgstr ""
+
+#: patterns/contact.php:12
+msgid "Not sure about all the answers yet? That’s fine. We can figure them out together."
+msgstr ""
+
+#: patterns/faq.php
+msgctxt "Pattern title"
+msgid "FAQ"
+msgstr ""
+
+#: patterns/faq.php
+msgctxt "Pattern description"
+msgid "A question and answer section built with the native Details block."
+msgstr ""
+
+#: patterns/faq.php:15
+msgid "Questions, answered."
+msgstr ""
+
+#: patterns/faq.php:19
+msgid "How does a project start?"
+msgstr ""
+
+#: patterns/faq.php:19
+msgid "With a short conversation about your goals, your timing and what is getting in the way. From that conversation we agree on a concrete first step."
+msgstr ""
+
+#: patterns/faq.php:23
+msgid "How long does a typical project take?"
+msgstr ""
+
+#: patterns/faq.php:23
+msgid "It depends on the scope. We agree on the stages and the time each one needs before the work starts, so the plan is clear from the beginning."
+msgstr ""
+
+#: patterns/faq.php:27
+msgid "Do you work with existing brands and websites?"
+msgstr ""
+
+#: patterns/faq.php:27
+msgid "Yes. We often start from what already works and refine the system, the message and the digital product around it."
+msgstr ""
+
+#: patterns/faq.php:31
+msgid "What happens after the launch?"
+msgstr ""
+
+#: patterns/faq.php:31
+msgid "You keep the system, the documentation and the ability to continue without us. If you want a partner for the next stage, we can arrange it."
+msgstr ""
+
+#: patterns/footer.php
+msgctxt "Pattern title"
+msgid "Air footer"
+msgstr ""
+
+#: patterns/footer.php:22
+#: patterns/hero.php:18
+msgid "Ideas need room. We make it."
+msgstr ""
+
+#: patterns/footer.php:23
+msgid "Explore"
+msgstr ""
+
+#: patterns/footer.php:24
+msgid "Get in touch"
+msgstr ""
+
+#: patterns/footer.php:24
+msgid "Write to us"
+msgstr ""
+
+#: patterns/footer.php:24
+msgid "Yekaterinburg · Working worldwide"
+msgstr ""
+
+#: patterns/footer.php:27
+msgid "Your studio. Built with WordPress."
+msgstr ""
+
+#: patterns/footer.php:27
+msgid "Privacy"
+msgstr ""
+
+#: patterns/header.php
+msgctxt "Pattern title"
+msgid "Air header"
+msgstr ""
+
+#: patterns/header.php:12
+#: patterns/not-found.php:11
+#: patterns/utilities.php:11
+msgid "Search"
+msgstr ""
+
+#: patterns/header.php:18
+msgid "Search the site…"
+msgstr ""
+
+#: patterns/header.php:18
+msgid "Let’s talk"
+msgstr ""
+
+#: patterns/hero.php
+msgctxt "Pattern title"
+msgid "Air hero"
+msgstr ""
+
+#: patterns/hero.php
+msgctxt "Pattern description"
+msgid "A spacious editorial introduction with an original geometric illustration."
+msgstr ""
+
+#: patterns/hero.php:12
+msgid "Hero section"
+msgstr ""
+
+#: patterns/hero.php:17
+msgid "Independent design studio"
+msgstr ""
+
+#: patterns/hero.php:19
+msgid "We shape clear brands and digital experiences for people building a more thoughtful world."
+msgstr ""
+
+#: patterns/hero.php:21
+msgid "Explore our work"
+msgstr ""
+
+#: patterns/hero.php:22
+msgid "Meet the studio"
+msgstr ""
+
+#: patterns/hero.php:26
+msgid "Abstract composition of airy spaces, soft light and cobalt forms"
+msgstr ""
+
+#: patterns/hero.php:31
+msgid "Strategy · Identity · Digital"
+msgstr ""
+
+#: patterns/hero.php:32
+msgid "Small team. Senior attention. Lasting partnerships."
+msgstr ""
+
+#: patterns/home.php
+msgctxt "Pattern title"
+msgid "Studio home"
+msgstr ""
+
+#: patterns/home.php
+msgctxt "Pattern description"
+msgid "A complete studio homepage with an introduction, services, selected work, process and journal."
+msgstr ""
+
+#: patterns/journal-header.php
+msgctxt "Pattern title"
+msgid "Journal introduction"
+msgstr ""
+
+#: patterns/journal-header.php:11
+msgid "Journal"
+msgstr ""
+
+#: patterns/journal-header.php:11
+msgid "Ideas in progress."
+msgstr ""
+
+#: patterns/journal-header.php:11
+msgid "Notes on design, collaboration and making digital things a little more human."
+msgstr ""
+
+#: patterns/latest-posts.php
+msgctxt "Pattern title"
+msgid "Latest journal entries"
+msgstr ""
+
+#: patterns/latest-posts.php
+msgctxt "Pattern description"
+msgid "A three-column query of recent posts with images and excerpts."
+msgstr ""
+
+#: patterns/latest-posts.php:12
+msgid "Journal section"
+msgstr ""
+
+#: patterns/latest-posts.php:14
+msgid "Notes from the studio."
+msgstr ""
+
+#: patterns/latest-posts.php:14
+msgid "Visit the journal"
+msgstr ""
+
+#: patterns/latest-posts.php:15
+msgid "Read article"
+msgstr ""
+
+#: patterns/no-results.php
+msgctxt "Pattern title"
+msgid "No results"
+msgstr ""
+
+#: patterns/no-results.php:14
+msgid "Nothing here just yet."
+msgstr ""
+
+#: patterns/no-results.php:14
+msgid "Try a different search or explore the latest entries in the journal."
+msgstr ""
+
+#: patterns/no-results.php:14
+msgid "Browse the journal"
+msgstr ""
+
+#: patterns/not-found.php
+msgctxt "Pattern title"
+msgid "Page not found"
+msgstr ""
+
+#: patterns/not-found.php:11
+msgid "A little too much space."
+msgstr ""
+
+#: patterns/not-found.php:11
+msgid "The page you’re looking for has moved or no longer exists. Try a search, or return to the beginning."
+msgstr ""
+
+#: patterns/not-found.php:11
+msgid "Back to the homepage"
+msgstr ""
+
+#: patterns/page-intro.php
+msgctxt "Pattern title"
+msgid "Page introduction"
+msgstr ""
+
+#: patterns/page-intro.php
+msgctxt "Pattern description"
+msgid "An editorial title and short introduction for any page."
+msgstr ""
+
+#: patterns/page-intro.php:13
+msgid "A little about us"
+msgstr ""
+
+#: patterns/page-intro.php:13
+msgid "Small by design. Curious by nature."
+msgstr ""
+
+#: patterns/page-intro.php:13
+msgid "We’re a close-knit team of designers and strategists who believe the best work starts with paying attention."
+msgstr ""
+
+#: patterns/pricing.php
+msgctxt "Pattern title"
+msgid "Pricing"
+msgstr ""
+
+#: patterns/pricing.php
+msgctxt "Pattern description"
+msgid "Three pricing plans with native columns, text and buttons."
+msgstr ""
+
+#: patterns/pricing.php:15
+msgid "Ways to work together."
+msgstr ""
+
+#: patterns/pricing.php:25
+msgid "Consulting"
+msgstr ""
+
+#: patterns/pricing.php:28
+msgid "From €2,400"
+msgstr ""
+
+#: patterns/pricing.php:31
+msgid "A focused review of what exists, a clear list of what to improve and the order in which to do it."
+msgstr ""
+
+#: patterns/pricing.php:34
+msgid "Book a consultation"
+msgstr ""
+
+#: patterns/pricing.php:46
+msgid "Most chosen"
+msgstr ""
+
+#: patterns/pricing.php:49
+msgid "Full project"
+msgstr ""
+
+#: patterns/pricing.php:52
+msgid "From €8,000"
+msgstr ""
+
+#: patterns/pricing.php:55
+msgid "Strategy, identity and a digital product built as one system, from the first workshop to the launch."
+msgstr ""
+
+#: patterns/pricing.php:58
+msgid "Start a project"
+msgstr ""
+
+#: patterns/pricing.php:70
+msgid "Support"
+msgstr ""
+
+#: patterns/pricing.php:73
+msgid "From €900 / month"
+msgstr ""
+
+#: patterns/pricing.php:76
+msgid "A regular day of design and development work for teams that keep their system alive."
+msgstr ""
+
+#: patterns/pricing.php:79
+msgid "Discuss a retainer"
+msgstr ""
+
+#: patterns/process.php
+msgctxt "Pattern title"
+msgid "A clear working process"
+msgstr ""
+
+#: patterns/process.php
+msgctxt "Pattern description"
+msgid "A three-step collaborative process, free from exaggerated promises."
+msgstr ""
+
+#: patterns/process.php:12
+msgid "Process section"
+msgstr ""
+
+#: patterns/process.php:15
+msgid "How we work"
+msgstr ""
+
+#: patterns/process.php:15
+msgid "Good work is a conversation."
+msgstr ""
+
+#: patterns/process.php:15
+msgid "You’ll always know what we’re doing, why it matters and what we need from you. Decisions stay visible, feedback stays human."
+msgstr ""
+
+#: patterns/process.php:17
+msgid "Listen before drawing"
+msgstr ""
+
+#: patterns/process.php:17
+msgid "We talk to the people involved, understand the constraints and agree what success should look like."
+msgstr ""
+
+#: patterns/process.php:18
+msgid "Explore with intent"
+msgstr ""
+
+#: patterns/process.php:18
+msgid "We test a small number of strong directions against real content and real use cases, not empty mockups."
+msgstr ""
+
+#: patterns/process.php:19
+msgid "Make it useful"
+msgstr ""
+
+#: patterns/process.php:19
+msgid "We document the system, build with care and give your team the confidence to carry it forward."
+msgstr ""
+
+#: patterns/projects-grid.php
+msgctxt "Pattern title"
+msgid "Project cards"
+msgstr ""
+
+#: patterns/projects-grid.php
+msgctxt "Pattern description"
+msgid "Three linked project cards that reflow in an adaptive grid. Place it under any introduction."
+msgstr ""
+
+#: patterns/projects.php
+msgctxt "Pattern title"
+msgid "Selected projects"
+msgstr ""
+
+#: patterns/projects.php
+msgctxt "Pattern description"
+msgid "Three project cards with original artwork and concise outcomes, introduced by a section heading."
+msgstr ""
+
+#: patterns/projects.php:12
+msgid "Projects section"
+msgstr ""
+
+#: patterns/projects.php:16
+msgid "A few things we’ve shaped."
+msgstr ""
+
+#: patterns/projects.php:17
+msgid "View all projects"
+msgstr ""
+
+#: patterns/related-posts.php
+msgctxt "Pattern title"
+msgid "Related posts"
+msgstr ""
+
+#: patterns/related-posts.php:14
+msgid "Related notes"
+msgstr ""
+
+#: patterns/related-posts.php:24
+msgid "No related articles yet."
+msgstr ""
+
+#: patterns/services.php
+msgctxt "Pattern title"
+msgid "Three service cards"
+msgstr ""
+
+#: patterns/services.php
+msgctxt "Pattern description"
+msgid "A balanced introduction and three clearly explained services."
+msgstr ""
+
+#: patterns/services.php:12
+msgid "Services section"
+msgstr ""
+
+#: patterns/services.php:15
+msgid "What we do"
+msgstr ""
+
+#: patterns/services.php:15
+msgid "Clarity at every step."
+msgstr ""
+
+#: patterns/services.php:16
+msgid "From the first useful question to the final considered detail, we bring strategy and design together. One team, no handoffs into the unknown."
+msgstr ""
+
+#: patterns/services.php:19
+msgid "Discover"
+msgstr ""
+
+#: patterns/services.php:19
+msgid "Strategy & direction"
+msgstr ""
+
+#: patterns/services.php:19
+msgid "Research, positioning and a practical creative brief that aligns your team before pixels enter the picture."
+msgstr ""
+
+#: patterns/services.php:20
+msgid "Define"
+msgstr ""
+
+#: patterns/services.php:20
+msgid "Identity & expression"
+msgstr ""
+
+#: patterns/services.php:20
+msgid "A visual and verbal language that feels unmistakably yours, with useful tools to keep it coherent as you grow."
+msgstr ""
+
+#: patterns/services.php:21
+msgid "Build"
+msgstr ""
+
+#: patterns/services.php:21
+msgid "Digital experiences"
+msgstr ""
+
+#: patterns/services.php:21
+msgid "Accessible, responsive websites that are easy to use and just as easy for your own team to edit and evolve."
+msgstr ""
+
+#: patterns/team.php
+msgctxt "Pattern title"
+msgid "Team"
+msgstr ""
+
+#: patterns/team.php
+msgctxt "Pattern description"
+msgid "A team section with names, roles and short biographies."
+msgstr ""
+
+#: patterns/team.php:15
+msgid "The people behind the work."
+msgstr ""
+
+#: patterns/team.php:25
+msgid "Elena Morozova"
+msgstr ""
+
+#: patterns/team.php:28
+msgid "Co-founder, strategy"
+msgstr ""
+
+#: patterns/team.php:31
+msgid "Turns a scattered set of ambitions into a plan the whole team can act on."
+msgstr ""
+
+#: patterns/team.php:43
+msgid "Igor Danilov"
+msgstr ""
+
+#: patterns/team.php:46
+msgid "Co-founder, design"
+msgstr ""
+
+#: patterns/team.php:49
+msgid "Builds visual systems that stay recognisable across every format and channel."
+msgstr ""
+
+#: patterns/team.php:61
+msgid "Sofia Petrova"
+msgstr ""
+
+#: patterns/team.php:64
+msgid "Digital products"
+msgstr ""
+
+#: patterns/team.php:67
+msgid "Designs interfaces that answer real needs and stay easy to maintain."
+msgstr ""
+
+#: patterns/testimonial.php
+msgctxt "Pattern title"
+msgid "Considered testimonial"
+msgstr ""
+
+#: patterns/testimonial.php
+msgctxt "Pattern description"
+msgid "A prominent customer quote with restrained attribution."
+msgstr ""
+
+#: patterns/testimonial.php:12
+msgid "Testimonial section"
+msgstr ""
+
+#: patterns/testimonial.php:14
+msgid "A shared perspective"
+msgstr ""
+
+#: patterns/testimonial.php:15
+msgid "“They gave us more than a new identity. They gave our team a clearer way to talk about what matters.”"
+msgstr ""
+
+#: patterns/testimonial.php:15
+msgid "Elena Morozova — Co-founder, Kile"
+msgstr ""
+
+#: patterns/utilities.php
+msgctxt "Pattern title"
+msgid "Search introduction"
+msgstr ""
+
+#: patterns/utilities.php:11
+msgid "Search the journal…"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Paper"
+msgstr ""
+
+#: theme.json
+#: styles/clay.json
+#: styles/sage.json
+msgctxt "Color name"
+msgid "Surface"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Ink"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Muted"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Line"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Soft"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Cobalt"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Cobalt mist"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Night"
+msgstr ""
+
+#: theme.json
+#: styles/dark.json
+msgctxt "Color name"
+msgid "Night text"
+msgstr ""
+
+#: theme.json
+msgctxt "Gradient name"
+msgid "Air"
+msgstr ""
+
+#: theme.json
+msgctxt "Gradient name"
+msgid "Cobalt"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Small"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Medium"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Large"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Extra large"
+msgstr ""
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Display"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Manrope"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Prata"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "System Sans"
+msgstr ""
+
+#: theme.json
+msgctxt "Font family name"
+msgid "System Serif"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "2XS"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "XS"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "S"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "M"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "L"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "XL"
+msgstr ""
+
+#: theme.json
+msgctxt "Space size name"
+msgid "2XL"
+msgstr ""
+
+#: theme.json
+msgctxt "Shadow name"
+msgid "Lift"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Header"
+msgstr ""
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Footer"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Blank — content only"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Page with introduction"
+msgstr ""
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Page — wide content"
+msgstr ""
+
+#: styles/block/section-airy.json
+msgctxt "Style variation name"
+msgid "Airy section"
+msgstr ""
+
+#: styles/block/section-card.json
+msgctxt "Style variation name"
+msgid "Surface card"
+msgstr ""
+
+#: styles/block/section-compact.json
+msgctxt "Style variation name"
+msgid "Compact section"
+msgstr ""
+
+#: styles/block/section-contrast.json
+msgctxt "Style variation name"
+msgid "Contrast section"
+msgstr ""
+
+#: styles/clay.json
+msgctxt "Style variation name"
+msgid "Porcelain & Clay"
+msgstr ""
+
+#: styles/clay.json
+msgctxt "Color name"
+msgid "Porcelain"
+msgstr ""
+
+#: styles/clay.json
+msgctxt "Color name"
+msgid "Earth ink"
+msgstr ""
+
+#: styles/clay.json
+msgctxt "Color name"
+msgid "Earth muted"
+msgstr ""
+
+#: styles/clay.json
+msgctxt "Color name"
+msgid "Clay line"
+msgstr ""
+
+#: styles/clay.json
+msgctxt "Color name"
+msgid "Clay soft"
+msgstr ""
+
+#: styles/clay.json
+msgctxt "Color name"
+msgid "Clay accent"
+msgstr ""
+
+#: styles/clay.json
+msgctxt "Color name"
+msgid "Clay mist"
+msgstr ""
+
+#: styles/clay.json
+msgctxt "Color name"
+msgid "Earth"
+msgstr ""
+
+#: styles/clay.json
+msgctxt "Color name"
+msgid "Earth text"
+msgstr ""
+
+#: styles/dark.json
+msgctxt "Style variation name"
+msgid "Night Air"
+msgstr ""
+
+#: styles/dark.json
+msgctxt "Color name"
+msgid "Night paper"
+msgstr ""
+
+#: styles/dark.json
+msgctxt "Color name"
+msgid "Night surface"
+msgstr ""
+
+#: styles/dark.json
+msgctxt "Color name"
+msgid "Moonlight"
+msgstr ""
+
+#: styles/dark.json
+msgctxt "Color name"
+msgid "Night muted"
+msgstr ""
+
+#: styles/dark.json
+msgctxt "Color name"
+msgid "Night line"
+msgstr ""
+
+#: styles/dark.json
+msgctxt "Color name"
+msgid "Night soft"
+msgstr ""
+
+#: styles/dark.json
+msgctxt "Color name"
+msgid "Night cobalt"
+msgstr ""
+
+#: styles/dark.json
+msgctxt "Color name"
+msgid "Night cobalt mist"
+msgstr ""
+
+#: styles/dark.json
+msgctxt "Color name"
+msgid "Deep night"
+msgstr ""
+
+#: styles/sage.json
+msgctxt "Style variation name"
+msgid "Sage"
+msgstr ""
+
+#: styles/sage.json
+msgctxt "Color name"
+msgid "Sage paper"
+msgstr ""
+
+#: styles/sage.json
+msgctxt "Color name"
+msgid "Forest ink"
+msgstr ""
+
+#: styles/sage.json
+msgctxt "Color name"
+msgid "Sage muted"
+msgstr ""
+
+#: styles/sage.json
+msgctxt "Color name"
+msgid "Sage line"
+msgstr ""
+
+#: styles/sage.json
+msgctxt "Color name"
+msgid "Sage soft"
+msgstr ""
+
+#: styles/sage.json
+msgctxt "Color name"
+msgid "Sage accent"
+msgstr ""
+
+#: styles/sage.json
+msgctxt "Color name"
+msgid "Sage mist"
+msgstr ""
+
+#: styles/sage.json
+msgctxt "Color name"
+msgid "Forest"
+msgstr ""
+
+#: styles/sage.json
+msgctxt "Color name"
+msgid "Forest text"
+msgstr ""
+
+#: styles/serif.json
+msgctxt "Style variation name"
+msgid "Editorial Serif"
+msgstr ""

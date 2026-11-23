@@ -1,0 +1,89 @@
+/* The ring and colors remain customizable through Global Styles. */
+.aeriqora-back-to-top {
+  --aeriqora-back-top-progress: 0deg;
+  --aeriqora-back-top-size: 52px;
+  --aeriqora-back-top-ring: var(--wp--preset--color--accent, #3458c6);
+  --aeriqora-back-top-track: var(--wp--preset--color--line, #dce1eb);
+  position: fixed;
+  z-index: 100;
+  inset-block-end: max(1.5rem, env(safe-area-inset-bottom));
+  inline-size: var(--aeriqora-back-top-size);
+  block-size: var(--aeriqora-back-top-size);
+  min-inline-size: 44px;
+  min-block-size: 44px;
+  padding: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 0;
+  border-radius: 50%;
+  cursor: pointer;
+  color: var(--wp--preset--color--paper, #f7f8fc);
+  background: transparent;
+  box-shadow: 0 8px 28px rgba(24, 34, 55, .16);
+  -webkit-tap-highlight-color: transparent;
+}
+.aeriqora-back-to-top[hidden] { display: none; }
+.aeriqora-back-to-top--right { inset-inline-end: max(1.5rem, env(safe-area-inset-right)); }
+.aeriqora-back-to-top--left { inset-inline-start: max(1.5rem, env(safe-area-inset-left)); }
+.aeriqora-back-to-top--compact { --aeriqora-back-top-size: 44px; }
+.aeriqora-back-to-top--large { --aeriqora-back-top-size: 60px; }
+.aeriqora-back-to-top--square { border-radius: 1rem; }
+.aeriqora-back-to-top__ring,
+.aeriqora-back-to-top__ring::before {
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+}
+.aeriqora-back-to-top__ring {
+  background: conic-gradient(var(--aeriqora-back-top-ring) var(--aeriqora-back-top-progress), var(--aeriqora-back-top-track) 0);
+}
+.aeriqora-back-to-top__ring::before {
+  content: "";
+  inset: 3px;
+  background: var(--wp--preset--color--accent, #3458c6);
+  transition: background-color 180ms ease;
+}
+.aeriqora-back-to-top__arrow {
+  position: relative;
+  z-index: 1;
+  inline-size: 24px;
+  block-size: 24px;
+  pointer-events: none;
+}
+.aeriqora-back-to-top--outline {
+  color: var(--wp--preset--color--accent, #3458c6);
+  box-shadow: 0 6px 22px rgba(24, 34, 55, .10);
+}
+.aeriqora-back-to-top--outline .aeriqora-back-to-top__ring::before {
+  background: var(--wp--preset--color--surface, #fff);
+  border: 1px solid var(--wp--preset--color--accent, #3458c6);
+}
+.aeriqora-back-to-top--minimal {
+  color: var(--wp--preset--color--ink, #182237);
+  --aeriqora-back-top-track: transparent;
+  box-shadow: none;
+}
+.aeriqora-back-to-top--minimal .aeriqora-back-to-top__ring::before {
+  background: var(--wp--preset--color--surface, #fff);
+}
+.aeriqora-back-to-top:hover .aeriqora-back-to-top__ring::before {
+  background: var(--wp--preset--color--ink, #182237);
+}
+.aeriqora-back-to-top--outline:hover,
+.aeriqora-back-to-top--minimal:hover { color: var(--wp--preset--color--paper, #f7f8fc); }
+.aeriqora-back-to-top:focus-visible {
+  outline: 3px solid var(--wp--preset--color--accent, #3458c6);
+  outline-offset: 5px;
+}
+@media (max-width: 480px) {
+  .aeriqora-back-to-top { inset-block-end: max(1rem, env(safe-area-inset-bottom)); }
+  .aeriqora-back-to-top--right { inset-inline-end: max(1rem, env(safe-area-inset-right)); }
+  .aeriqora-back-to-top--left { inset-inline-start: max(1rem, env(safe-area-inset-left)); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .aeriqora-back-to-top__ring::before { transition: none; }
+}
+@media print {
+  .aeriqora-back-to-top { display: none; }
+}

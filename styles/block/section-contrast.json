@@ -1,0 +1,31 @@
+{
+  "$schema": "https://schemas.wp.org/wp/6.6/theme.json",
+  "version": 3,
+  "slug": "section-contrast",
+  "title": "Contrast section",
+  "blockTypes": ["core/group", "core/columns", "core/cover"],
+  "styles": {
+    "color": { "background": "var:preset|color|night", "text": "var:preset|color|night-text" },
+    "border": { "radius": "24px" },
+    "spacing": {
+      "padding": {
+        "top": "var:preset|spacing|60",
+        "right": "var:preset|spacing|60",
+        "bottom": "var:preset|spacing|60",
+        "left": "var:preset|spacing|60"
+      }
+    },
+    "elements": {
+      "heading": { "color": { "text": "var:preset|color|night-text" } },
+      "link": { "color": { "text": "var:preset|color|night-text" }, ":hover": { "color": { "text": "var:preset|color|accent-soft" } } },
+      "caption": { "color": { "text": "var:preset|color|night-text" } }
+    },
+    "blocks": {
+      "core/paragraph": { "color": { "text": "var:preset|color|night-text" } },
+      "core/button": {
+        "color": { "background": "var:preset|color|night-text", "text": "var:preset|color|night" },
+        ":hover": { "color": { "background": "var:preset|color|accent-soft", "text": "var:preset|color|night" } }
+      }
+    }
+  }
+}
