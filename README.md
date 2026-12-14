@@ -2,13 +2,13 @@
 
 A free WordPress block theme for creative studios, portfolios and online journals. Build with the native Site Editor, reusable patterns, four colour palettes and locally bundled Manrope and Prata fonts.
 
-[Download Aeriqora 2.3.0](https://github.com/acidtmn/aeriqora/releases/latest) · [Studio product page](https://kodalexandrova.ru/products/aeriqora)
+[Download Aeriqora 2.3.2](https://github.com/acidtmn/aeriqora/releases/latest) · [Studio product page](https://kodalexandrova.ru/products/aeriqora)
 
 ![Aeriqora studio homepage](screenshot.png)
 
 ## Installation
 
-1. Download the installable aeriqora-2.3.0.zip asset from the release.
+1. Download the installable aeriqora-2.3.2.zip asset from the release.
 2. In WordPress, open Appearance → Themes → Add New → Upload Theme.
 3. Choose the archive, install the theme and activate it.
 

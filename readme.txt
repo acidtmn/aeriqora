@@ -6,7 +6,7 @@ Author URI: https://kodalexandrova.ru/
 Requires at least: 6.6
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 2.3.0
+Stable tag: 2.3.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -197,6 +197,18 @@ Yes. Aeriqora is licensed under the GNU GPL v2 or later, so it can be used on
 unlimited sites.
 
 == Changelog ==
+
+= 2.3.2 =
+
+* Render the journal template when the front page is set to show latest posts.
+* Keep legacy image captions and preformatted text within the reading area.
+* Show pattern links when their destination exists and use the configured posts page for the journal.
+* Use "Porcelain and Clay" as the style title so its directory preview link opens the correct variation.
+
+= 2.3.1 =
+* Declared featured image support explicitly in the theme setup.
+* Registered the four section styles through the WordPress block styles API,
+  retaining their names, settings and support for existing blocks.
 
 = 2.3.0 =
 * Removed the "Aeriqora" page under Appearance; every option is in the Customizer.

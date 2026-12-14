@@ -8,6 +8,8 @@
  *
  * @package Aeriqora
  */
+
+$aeriqora_contact_url = aeriqora_page_url( 'contact', '' );
 ?>
 <!-- wp:group {"align":"wide","className":"is-style-section-airy","style":{"spacing":{"padding":{"top":"var:preset|spacing|60","bottom":"var:preset|spacing|70"}}},"layout":{"type":"constrained"}} -->
 <div class="wp-block-group alignwide is-style-section-airy" style="padding-top:var(--wp--preset--spacing--60);padding-bottom:var(--wp--preset--spacing--70)">
@@ -30,9 +32,9 @@
 				<!-- wp:paragraph -->
 				<p><?php echo esc_html__( 'A focused review of what exists, a clear list of what to improve and the order in which to do it.', 'aeriqora' ); ?></p>
 				<!-- /wp:paragraph -->
-				<!-- wp:button -->
-				<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="<?php echo esc_url( aeriqora_page_url( 'contact' ) ); ?>"><?php echo esc_html__( 'Book a consultation', 'aeriqora' ); ?></a></div>
-				<!-- /wp:button -->
+				<?php if ( $aeriqora_contact_url ) : ?><!-- wp:button -->
+				<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="<?php echo esc_url( $aeriqora_contact_url ); ?>"><?php echo esc_html__( 'Book a consultation', 'aeriqora' ); ?></a></div>
+				<!-- /wp:button --><?php endif; ?>
 			</div>
 			<!-- /wp:group -->
 		</div>
@@ -54,9 +56,9 @@
 				<!-- wp:paragraph -->
 				<p><?php echo esc_html__( 'Strategy, identity and a digital product built as one system, from the first workshop to the launch.', 'aeriqora' ); ?></p>
 				<!-- /wp:paragraph -->
-				<!-- wp:button -->
-				<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="<?php echo esc_url( aeriqora_page_url( 'contact' ) ); ?>"><?php echo esc_html__( 'Start a project', 'aeriqora' ); ?></a></div>
-				<!-- /wp:button -->
+				<?php if ( $aeriqora_contact_url ) : ?><!-- wp:button -->
+				<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="<?php echo esc_url( $aeriqora_contact_url ); ?>"><?php echo esc_html__( 'Start a project', 'aeriqora' ); ?></a></div>
+				<!-- /wp:button --><?php endif; ?>
 			</div>
 			<!-- /wp:group -->
 		</div>
@@ -75,9 +77,9 @@
 				<!-- wp:paragraph -->
 				<p><?php echo esc_html__( 'A regular day of design and development work for teams that keep their system alive.', 'aeriqora' ); ?></p>
 				<!-- /wp:paragraph -->
-				<!-- wp:button -->
-				<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="<?php echo esc_url( aeriqora_page_url( 'contact' ) ); ?>"><?php echo esc_html__( 'Discuss a retainer', 'aeriqora' ); ?></a></div>
-				<!-- /wp:button -->
+				<?php if ( $aeriqora_contact_url ) : ?><!-- wp:button -->
+				<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="<?php echo esc_url( $aeriqora_contact_url ); ?>"><?php echo esc_html__( 'Discuss a retainer', 'aeriqora' ); ?></a></div>
+				<!-- /wp:button --><?php endif; ?>
 			</div>
 			<!-- /wp:group -->
 		</div>

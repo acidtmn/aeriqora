@@ -16,6 +16,7 @@ function aeriqora_setup() {
 	load_theme_textdomain( 'aeriqora', get_template_directory() . '/languages' );
 	add_theme_support( 'automatic-feed-links' );
 	add_theme_support( 'responsive-embeds' );
+	add_theme_support( 'post-thumbnails' );
 	// Block themes receive HTML5 support from WordPress core, so the theme does
 	// not declare it again: the "script" and "style" arguments were deprecated
 	// in WordPress 7.0.
@@ -210,6 +211,7 @@ function aeriqora_register_pattern_categories() {
 add_action( 'init', 'aeriqora_register_pattern_categories' );
 
 require_once get_template_directory() . '/inc/back-to-top.php';
+require_once get_template_directory() . '/inc/block-styles.php';
 require_once get_template_directory() . '/inc/options.php';
 require_once get_template_directory() . '/inc/patterns.php';
 require_once get_template_directory() . '/inc/post-extras.php';

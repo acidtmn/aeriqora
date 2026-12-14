@@ -1,6 +1,6 @@
 msgid ""
 msgstr ""
-"Project-Id-Version: Aeriqora 2.3.0\n"
+"Project-Id-Version: Aeriqora 2.3.2\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/theme/aeriqora\n"
 "Last-Translator: Kirill Aleksandrov\n"
 "Language-Team: Russian\n"
@@ -20,8 +20,8 @@ msgstr "https://kodalexandrova.ru/products/aeriqora"
 msgid "Aeriqora"
 msgstr "Aeriqora"
 
-msgid "A spacious block theme for studios, businesses and editorial sites. Global Styles, local fonts and patterns."
-msgstr "Просторная блок-тема для студий, вдумчивого бизнеса и редакционных сайтов. Глобальные стили, локальные шрифты и паттерны."
+msgid "A free WordPress block theme for creative studios, portfolios and journals, with editorial layouts, local fonts and flexible style presets."
+msgstr "Бесплатная блок-тема WordPress для творческих студий, портфолио и журналов с редакционными макетами, локальными шрифтами и гибкими наборами стилей."
 
 msgid "Kirill Aleksandrov"
 msgstr "Kirill Aleksandrov"
@@ -167,8 +167,8 @@ msgstr "Night Air — тёмный фон и светлые акценты"
 msgid "Sage — calm green"
 msgstr "Sage — спокойный зелёный"
 
-msgid "Porcelain & Clay — warm neutrals"
-msgstr "Porcelain & Clay — тёплые натуральные оттенки"
+msgid "Porcelain and Clay — warm neutrals"
+msgstr "Porcelain and Clay — тёплые натуральные оттенки"
 
 msgid "The palette applies to the entire site, including buttons and comments. An explicit choice takes precedence over matching Global Styles values."
 msgstr "Палитра применяется ко всему сайту, включая кнопки и комментарии. Выбранный здесь вариант имеет приоритет над соответствующими значениями глобальных стилей."
@@ -1181,7 +1181,7 @@ msgid "Contrast section"
 msgstr "Контрастная секция"
 
 msgctxt "Style variation name"
-msgid "Porcelain & Clay"
+msgid "Porcelain and Clay"
 msgstr "Фарфор и глина"
 
 msgctxt "Color name"

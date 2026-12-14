@@ -2,14 +2,14 @@
 # This file is distributed under the GNU General Public License v2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Aeriqora 2.3.0\n"
+"Project-Id-Version: Aeriqora 2.3.2\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/theme/aeriqora\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-23T10:34:56+00:00\n"
+"POT-Creation-Date: 2026-12-14T09:50:01+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: aeriqora\n"
@@ -26,7 +26,7 @@ msgstr ""
 
 #. Description of the theme
 #: style.css
-msgid "A spacious block theme for studios, businesses and editorial sites. Global Styles, local fonts and patterns."
+msgid "A free WordPress block theme for creative studios, portfolios and journals, with editorial layouts, local fonts and flexible style presets."
 msgstr ""
 
 #. Author of the theme
@@ -39,11 +39,11 @@ msgstr ""
 msgid "https://kodalexandrova.ru/"
 msgstr ""
 
-#: functions.php:203
+#: functions.php:204
 msgid "Aeriqora — Page sections"
 msgstr ""
 
-#: functions.php:207
+#: functions.php:208
 msgid "Aeriqora — Full pages"
 msgstr ""
 
@@ -133,6 +133,26 @@ msgstr ""
 
 #: inc/back-to-top.php:202
 msgid "Used by screen readers and as a tooltip; up to 80 characters."
+msgstr ""
+
+#: inc/block-styles.php:24
+msgctxt "Style variation name"
+msgid "Airy section"
+msgstr ""
+
+#: inc/block-styles.php:42
+msgctxt "Style variation name"
+msgid "Compact section"
+msgstr ""
+
+#: inc/block-styles.php:53
+msgctxt "Style variation name"
+msgid "Surface card"
+msgstr ""
+
+#: inc/block-styles.php:79
+msgctxt "Style variation name"
+msgid "Contrast section"
 msgstr ""
 
 #: inc/customizer.php:178
@@ -229,7 +249,7 @@ msgid "Sage — calm green"
 msgstr ""
 
 #: inc/customizer.php:217
-msgid "Porcelain & Clay — warm neutrals"
+msgid "Porcelain and Clay — warm neutrals"
 msgstr ""
 
 #: inc/customizer.php:217
@@ -753,23 +773,23 @@ msgctxt "Pattern description"
 msgid "A useful invitation to start a conversation, not a sales countdown."
 msgstr ""
 
-#: patterns/call-to-action.php:12
+#: patterns/call-to-action.php:14
 msgid "Call to action section"
 msgstr ""
 
-#: patterns/call-to-action.php:14
+#: patterns/call-to-action.php:16
 msgid "Have something in mind?"
 msgstr ""
 
-#: patterns/call-to-action.php:14
+#: patterns/call-to-action.php:16
 msgid "Let’s give it some space."
 msgstr ""
 
-#: patterns/call-to-action.php:15
+#: patterns/call-to-action.php:17
 msgid "Tell us where you are and where you’d like to go. We’ll reply with useful questions, not a generic pitch."
 msgstr ""
 
-#: patterns/call-to-action.php:15
+#: patterns/call-to-action.php:17
 #: patterns/contact.php:12
 msgid "Start a conversation"
 msgstr ""
@@ -873,7 +893,7 @@ msgid "Air footer"
 msgstr ""
 
 #: patterns/footer.php:22
-#: patterns/hero.php:18
+#: patterns/hero.php:21
 msgid "Ideas need room. We make it."
 msgstr ""
 
@@ -912,11 +932,11 @@ msgstr ""
 msgid "Search"
 msgstr ""
 
-#: patterns/header.php:18
+#: patterns/header.php:20
 msgid "Search the site…"
 msgstr ""
 
-#: patterns/header.php:18
+#: patterns/header.php:20
 msgid "Let’s talk"
 msgstr ""
 
@@ -930,35 +950,35 @@ msgctxt "Pattern description"
 msgid "A spacious editorial introduction with an original geometric illustration."
 msgstr ""
 
-#: patterns/hero.php:12
+#: patterns/hero.php:15
 msgid "Hero section"
 msgstr ""
 
-#: patterns/hero.php:17
+#: patterns/hero.php:20
 msgid "Independent design studio"
 msgstr ""
 
-#: patterns/hero.php:19
+#: patterns/hero.php:22
 msgid "We shape clear brands and digital experiences for people building a more thoughtful world."
 msgstr ""
 
-#: patterns/hero.php:21
+#: patterns/hero.php:24
 msgid "Explore our work"
 msgstr ""
 
-#: patterns/hero.php:22
+#: patterns/hero.php:25
 msgid "Meet the studio"
 msgstr ""
 
-#: patterns/hero.php:26
+#: patterns/hero.php:29
 msgid "Abstract composition of airy spaces, soft light and cobalt forms"
 msgstr ""
 
-#: patterns/hero.php:31
+#: patterns/hero.php:34
 msgid "Strategy · Identity · Digital"
 msgstr ""
 
-#: patterns/hero.php:32
+#: patterns/hero.php:35
 msgid "Small team. Senior attention. Lasting partnerships."
 msgstr ""
 
@@ -999,19 +1019,19 @@ msgctxt "Pattern description"
 msgid "A three-column query of recent posts with images and excerpts."
 msgstr ""
 
-#: patterns/latest-posts.php:12
+#: patterns/latest-posts.php:17
 msgid "Journal section"
 msgstr ""
 
-#: patterns/latest-posts.php:14
+#: patterns/latest-posts.php:19
 msgid "Notes from the studio."
 msgstr ""
 
-#: patterns/latest-posts.php:14
+#: patterns/latest-posts.php:19
 msgid "Visit the journal"
 msgstr ""
 
-#: patterns/latest-posts.php:15
+#: patterns/latest-posts.php:20
 msgid "Read article"
 msgstr ""
 
@@ -1081,59 +1101,59 @@ msgctxt "Pattern description"
 msgid "Three pricing plans with native columns, text and buttons."
 msgstr ""
 
-#: patterns/pricing.php:15
+#: patterns/pricing.php:17
 msgid "Ways to work together."
 msgstr ""
 
-#: patterns/pricing.php:25
+#: patterns/pricing.php:27
 msgid "Consulting"
 msgstr ""
 
-#: patterns/pricing.php:28
+#: patterns/pricing.php:30
 msgid "From €2,400"
 msgstr ""
 
-#: patterns/pricing.php:31
+#: patterns/pricing.php:33
 msgid "A focused review of what exists, a clear list of what to improve and the order in which to do it."
 msgstr ""
 
-#: patterns/pricing.php:34
+#: patterns/pricing.php:36
 msgid "Book a consultation"
 msgstr ""
 
-#: patterns/pricing.php:46
+#: patterns/pricing.php:48
 msgid "Most chosen"
 msgstr ""
 
-#: patterns/pricing.php:49
+#: patterns/pricing.php:51
 msgid "Full project"
 msgstr ""
 
-#: patterns/pricing.php:52
+#: patterns/pricing.php:54
 msgid "From €8,000"
 msgstr ""
 
-#: patterns/pricing.php:55
+#: patterns/pricing.php:57
 msgid "Strategy, identity and a digital product built as one system, from the first workshop to the launch."
 msgstr ""
 
-#: patterns/pricing.php:58
+#: patterns/pricing.php:60
 msgid "Start a project"
 msgstr ""
 
-#: patterns/pricing.php:70
+#: patterns/pricing.php:72
 msgid "Support"
 msgstr ""
 
-#: patterns/pricing.php:73
+#: patterns/pricing.php:75
 msgid "From €900 / month"
 msgstr ""
 
-#: patterns/pricing.php:76
+#: patterns/pricing.php:78
 msgid "A regular day of design and development work for teams that keep their system alive."
 msgstr ""
 
-#: patterns/pricing.php:79
+#: patterns/pricing.php:81
 msgid "Discuss a retainer"
 msgstr ""
 
@@ -1207,15 +1227,15 @@ msgctxt "Pattern description"
 msgid "Three project cards with original artwork and concise outcomes, introduced by a section heading."
 msgstr ""
 
-#: patterns/projects.php:12
+#: patterns/projects.php:14
 msgid "Projects section"
 msgstr ""
 
-#: patterns/projects.php:16
+#: patterns/projects.php:18
 msgid "A few things we’ve shaped."
 msgstr ""
 
-#: patterns/projects.php:17
+#: patterns/projects.php:19
 msgid "View all projects"
 msgstr ""
 
@@ -1552,29 +1572,9 @@ msgctxt "Custom template name"
 msgid "Page — wide content"
 msgstr ""
 
-#: styles/block/section-airy.json
-msgctxt "Style variation name"
-msgid "Airy section"
-msgstr ""
-
-#: styles/block/section-card.json
-msgctxt "Style variation name"
-msgid "Surface card"
-msgstr ""
-
-#: styles/block/section-compact.json
-msgctxt "Style variation name"
-msgid "Compact section"
-msgstr ""
-
-#: styles/block/section-contrast.json
-msgctxt "Style variation name"
-msgid "Contrast section"
-msgstr ""
-
 #: styles/clay.json
 msgctxt "Style variation name"
-msgid "Porcelain & Clay"
+msgid "Porcelain and Clay"
 msgstr ""
 
 #: styles/clay.json

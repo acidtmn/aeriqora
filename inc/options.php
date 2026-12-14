@@ -112,6 +112,26 @@ function aeriqora_page_url( $path, $fallback = null ) {
 }
 
 /**
+ * Use the posts index for a posts-based front page unless its template was edited.
+ *
+ * @param string[] $templates Template candidates in priority order.
+ * @return string[]
+ */
+function aeriqora_posts_front_page_templates( $templates ) {
+	if ( ! is_home() || is_child_theme() ) {
+		return $templates;
+	}
+
+	$front_page = get_block_template( get_stylesheet() . '//front-page' );
+	if ( $front_page && 'theme' === $front_page->source ) {
+		return array( 'home.php', 'index.php' );
+	}
+
+	return $templates;
+}
+add_filter( 'frontpage_template_hierarchy', 'aeriqora_posts_front_page_templates' );
+
+/**
  * Test a marker class in parsed block attributes.
  *
  * @param array<string, mixed> $block Parsed block.
