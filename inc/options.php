@@ -23,7 +23,7 @@ function aeriqora_option_defaults() {
 		'header_sticky'       => false,
 		'header_compact'      => false,
 		'header_border'       => false,
-		'header_action'       => false, // The button needs a real destination; the pattern link resolves a Contact page or falls back to a placeholder.
+		'header_action'       => false, // Show the optional action only when a Contact page is available.
 		'header_search'       => true,
 		'home_hero'           => true,
 		'home_services'       => true,
@@ -100,13 +100,14 @@ function aeriqora_page_url( $path, $fallback = null ) {
 	if ( '' === $path ) {
 		return home_url( '/' );
 	}
-	if ( ! array_key_exists( $path, $urls ) ) {
+	$key = get_current_blog_id() . ':' . $path;
+	if ( ! array_key_exists( $key, $urls ) ) {
 		$page          = get_page_by_path( $path, OBJECT, 'page' );
 		$permalink     = $page instanceof WP_Post && 'publish' === $page->post_status ? get_permalink( $page ) : false;
-		$urls[ $path ] = $permalink ? $permalink : '';
+		$urls[ $key ]  = $permalink ? $permalink : '';
 	}
-	if ( '' !== $urls[ $path ] ) {
-		return $urls[ $path ];
+	if ( '' !== $urls[ $key ] ) {
+		return $urls[ $key ];
 	}
 	return null === $fallback ? home_url( '/' ) : $fallback;
 }
@@ -180,10 +181,13 @@ function aeriqora_design_theme_json( $theme_json ) {
 	}
 	$base       = aeriqora_style_definition( 'theme' );
 	$base_style = isset( $base['styles'] ) && is_array( $base['styles'] ) ? $base['styles'] : array();
+	if ( ! $base_style || ( 'global' !== $font && ! is_array( $base_style['typography'] ?? null ) ) ) {
+		return $theme_json;
+	}
 	$settings   = array();
 	$styles     = array();
 	if ( 'global' !== $palette ) {
-		$variation = aeriqora_style_definition( array( 'air' => 'theme', 'night' => 'dark', 'sage' => 'sage', 'clay' => 'clay' )[ $palette ] );
+		$variation = 'air' === $palette ? $base : aeriqora_style_definition( 'night' === $palette ? 'dark' : $palette );
 		$button    = array();
 		foreach ( array( 'color', ':hover', ':focus-visible' ) as $property ) {
 			if ( isset( $base_style['elements']['button'][ $property ] ) ) {
@@ -200,7 +204,8 @@ function aeriqora_design_theme_json( $theme_json ) {
 				'caption' => array( 'color' => isset( $base_style['elements']['caption']['color'] ) ? $base_style['elements']['caption']['color'] : array() ),
 			),
 		);
-		if ( isset( $variation['styles'] ) && is_array( $variation['styles'] ) ) {
+		// Air uses the base file. Its typography and spacing belong to Global Styles.
+		if ( 'air' !== $palette && isset( $variation['styles'] ) && is_array( $variation['styles'] ) ) {
 			$styles = array_replace_recursive( $styles, $variation['styles'] );
 		}
 	}
@@ -375,30 +380,36 @@ function aeriqora_option_query_attributes( $block ) {
 			$block['innerBlocks'][ $index ] = aeriqora_option_query_attributes( $inner_block );
 		}
 	}
-	$latest = aeriqora_explicit_choice( 'home_latest_count', array( '3', '6' ) );
-	if ( 'core/query' === $block['blockName'] && aeriqora_block_has_class( $block, 'aeriqora-home-journal-query' ) && null !== $latest ) {
-		$block['attrs']['query']['perPage'] = (int) $latest;
+	// This filter runs on every block. Read only the options used by this node.
+	$name = $block['blockName'] ?? '';
+	if ( 'core/query' === $name ) {
+		if ( isset( $block['attrs']['query'] ) && ! is_array( $block['attrs']['query'] ) ) {
+			return $block;
+		}
+		if ( aeriqora_block_has_class( $block, 'aeriqora-archive-query' ) ) {
+			$per_page = aeriqora_explicit_choice( 'archive_per_page', array( '3', '6', '9', '12' ) );
+		} elseif ( aeriqora_block_has_class( $block, 'aeriqora-home-journal-query' ) ) {
+			$per_page = aeriqora_explicit_choice( 'home_latest_count', array( '3', '6' ) );
+		} else {
+			return $block;
+		}
+		if ( null !== $per_page ) {
+			$block['attrs']['query']['perPage'] = (int) $per_page;
+		}
+		return $block;
 	}
-	$per_page = aeriqora_explicit_choice( 'archive_per_page', array( '3', '6', '9', '12' ) );
-	if ( 'core/query' === $block['blockName'] && aeriqora_block_has_class( $block, 'aeriqora-archive-query' ) && null !== $per_page ) {
-		$block['attrs']['query']['perPage'] = (int) $per_page;
+	if ( 'core/post-template' !== $name || ! aeriqora_block_has_class( $block, 'aeriqora-archive-posts' ) ) {
+		return $block;
 	}
 	$layout  = aeriqora_explicit_choice( 'archive_layout', array( 'grid', 'list' ) );
 	$columns = aeriqora_explicit_choice( 'archive_columns', array( '1', '2', '3' ) );
 	if ( null === $layout && null === $columns ) {
 		return $block;
 	}
-	if ( 'core/post-template' === $block['blockName'] && aeriqora_block_has_class( $block, 'aeriqora-archive-posts' ) ) {
-		if ( 'list' === $layout ) {
-			$columns = '1';
-		} elseif ( null === $columns ) {
-			$columns = '2';
-		}
-		$block['attrs']['layout'] = array(
-			'type'        => 'grid',
-			'columnCount' => (int) $columns,
-		);
-	}
+	$block['attrs']['layout'] = array(
+		'type'        => 'grid',
+		'columnCount' => 'list' === $layout ? 1 : (int) ( $columns ?? '2' ),
+	);
 	return $block;
 }
 add_filter( 'render_block_data', 'aeriqora_option_query_attributes' );
@@ -437,7 +448,33 @@ function aeriqora_option_block_visibility( $content, $block ) {
 	if ( is_admin() || ( defined( 'REST_REQUEST' ) && REST_REQUEST ) ) {
 		return $content;
 	}
-	$controls = array(
+	// A fragment jump alone can leave keyboard focus on the skip link.
+	// Keep the native landmark out of the normal Tab sequence.
+	if ( 'core/group' === ( $block['blockName'] ?? '' ) && 'main' === ( $block['attrs']['tagName'] ?? '' ) ) {
+		$landmark = new WP_HTML_Tag_Processor( $content );
+		if ( $landmark->next_tag( 'main' ) && null === $landmark->get_attribute( 'tabindex' ) ) {
+			$landmark->set_attribute( 'tabindex', '-1' );
+			return $landmark->get_updated_html();
+		}
+	}
+	$classes = $block['attrs']['className'] ?? '';
+	if ( ! is_string( $classes ) || false === strpos( $classes, 'aeriqora-' ) ) {
+		return $content;
+	}
+	// When the studio introduction is hidden, keep a native page title.
+	// Only the bundled front-page content opts in. Respect an existing h1.
+	if ( 'core/post-content' === ( $block['blockName'] ?? '' )
+		&& aeriqora_block_has_class( $block, 'aeriqora-front-content' )
+		&& ! aeriqora_option( 'home_hero' ) && is_front_page() && ! is_home() ) {
+		$tags = new WP_HTML_Tag_Processor( $content );
+		if ( ! $tags->next_tag( 'h1' ) ) {
+			$front_page = get_block_template( get_stylesheet() . '//front-page' );
+			if ( $front_page && 'theme' === $front_page->source && ! is_child_theme() ) {
+				return do_blocks( '<!-- wp:post-title {"level":1,"align":"wide"} /-->' ) . $content;
+			}
+		}
+	}
+	static $controls = array(
 		'aeriqora-header-action'       => 'header_action',
 		'aeriqora-header-search'       => 'header_search',
 		'aeriqora-home-hero'           => 'home_hero',
@@ -468,9 +505,17 @@ function aeriqora_option_block_visibility( $content, $block ) {
 		'aeriqora-comment-avatar'      => 'comments_avatars',
 		'aeriqora-comment-date'        => 'comments_dates',
 	);
-	foreach ( $controls as $class => $option ) {
-		if ( aeriqora_block_has_class( $block, $class ) && ! aeriqora_option( $option ) ) {
+	foreach ( preg_split( '/\s+/', $classes ) as $class ) {
+		if ( isset( $controls[ $class ] ) && ! aeriqora_option( $controls[ $class ] ) ) {
 			return '';
+		}
+	}
+	// Decorate an empty image slot only when the template still includes it.
+	// A removed block, a disabled thumbnail or a text-only list stays empty.
+	if ( 'core/post-featured-image' === ( $block['blockName'] ?? '' ) && '' === trim( $content ) ) {
+		$archive = aeriqora_block_has_class( $block, 'aeriqora-archive-featured' ) && 'list' !== aeriqora_option( 'archive_layout' );
+		if ( $archive || aeriqora_block_has_class( $block, 'aeriqora-journal-media' ) || aeriqora_block_has_class( $block, 'aeriqora-related-media' ) ) {
+			return '<div class="aeriqora-cover-art" aria-hidden="true"></div>';
 		}
 	}
 	return $content;

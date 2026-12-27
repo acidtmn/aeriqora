@@ -1,27 +1,35 @@
 # Aeriqora
 
-A free WordPress block theme for creative studios, portfolios and online journals. Build with the native Site Editor, reusable patterns, four colour palettes and locally bundled Manrope and Prata fonts.
+A free WordPress block theme for creative studios, portfolios and journals. Build your site in the WordPress Site Editor with editable patterns, four colour palettes and locally hosted Manrope and Prata fonts.
 
-[Download Aeriqora 2.3.2](https://github.com/acidtmn/aeriqora/releases/latest) · [Studio product page](https://kodalexandrova.ru/products/aeriqora)
+[Download Aeriqora 2.5.0 for WordPress](https://github.com/acidtmn/aeriqora/releases/download/v2.5.0/aeriqora-2.5.0.zip) · [Release notes](https://github.com/acidtmn/aeriqora/releases/tag/v2.5.0) · [Studio page](https://kodalexandrova.ru/products/aeriqora)
 
-![Aeriqora studio homepage](screenshot.png)
+![Aeriqora studio homepage with a cobalt arch overlooking the sea](screenshot.png)
 
 ## Installation
 
-1. Download the installable aeriqora-2.3.2.zip asset from the release.
-2. In WordPress, open Appearance → Themes → Add New → Upload Theme.
-3. Choose the archive, install the theme and activate it.
+Requires WordPress 6.6 or later and PHP 7.4 or later. The theme includes English and Russian and follows the site language.
 
-The interface ships in English and Russian and follows the WordPress language setting. Requires WordPress 6.6+ and PHP 7.4+. See [readme.txt](readme.txt) for features, accessibility, changelog and asset credits.
+1. Download **aeriqora-2.5.0.zip** from the release assets. The automatic source archives are intended for developers.
+2. In WordPress, open **Appearance → Themes → Add New → Upload Theme**.
+3. Choose the ZIP, install it and activate Aeriqora.
+
+By default, WordPress displays your latest posts. To reproduce the screenshot, insert the **Studio home** pattern on a new page, publish it and choose it as your static homepage under **Settings → Reading**. For the optional links, create About, Projects and Contact pages with the slugs `about`, `projects` and `contact` before inserting the pattern. You can edit the links later.
+
+Choose a style in **Appearance → Editor → Styles**. The Customizer lets you preview different combinations of colours, typography and layout widths. See [readme.txt](readme.txt) for the setup guide, changelog and artwork credits.
 
 ## На русском
 
-Aeriqora — бесплатная блок-тема WordPress для студий, портфолио и онлайн-журналов. Готовые композиции, спокойная типографика и четыре цветовые палитры помогают собрать свой сайт в штатном редакторе WordPress. В настройщике можно изменить палитру, шрифты и ширину макета с предпросмотром.
+Aeriqora — бесплатная блок-тема WordPress для студий, портфолио и журналов. В редакторе сайта можно собрать страницы из готовых секций, а в настройщике — сочетать палитры, шрифты и ширину макета. Шрифты Manrope и Prata загружаются с твоего сайта.
 
-Интерфейс темы доступен на русском и английском сразу после установки. Язык выбирается в WordPress.
+Для установки нужны WordPress 6.6 или новее и PHP 7.4 или новее. Интерфейс темы доступен на русском и английском. Язык выбирается в настройках WordPress.
 
-Скачай ZIP из раздела [Releases](https://github.com/acidtmn/aeriqora/releases/latest) или со [страницы студии](https://kodalexandrova.ru/products/aeriqora). В WordPress открой «Внешний вид → Темы → Добавить → Загрузить тему», загрузи архив и активируй тему.
+1. Скачай [установочный ZIP версии 2.5.0](https://github.com/acidtmn/aeriqora/releases/download/v2.5.0/aeriqora-2.5.0.zip).
+2. В WordPress открой **Внешний вид → Темы → Добавить тему → Загрузить тему**.
+3. Выбери архив, установи и активируй Aeriqora.
+
+По умолчанию на главной отображаются последние записи. Чтобы собрать страницу как на скриншоте, добавь на новую страницу паттерн **Studio home**, опубликуй её и назначь статической главной в разделе **Настройки → Чтение**. Для кнопок создай страницы с адресами `about`, `projects` и `contact` до вставки паттерна. Ссылки можно изменить в редакторе.
 
 ## License
 
-GPLv2 or later. See [License](LICENSE) and the resources section in [readme.txt](readme.txt) for the bundled font licences.
+GPLv2 or later. See [LICENSE](LICENSE) and the resources section in [readme.txt](readme.txt) for the bundled fonts and illustrations.

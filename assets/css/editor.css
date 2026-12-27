@@ -1,13 +1,8 @@
-/* Keep the editor visually aligned with the lightweight front end. */
+/* The front-end stylesheet supplies the palette, typography and spacing.
+   Keep overlays and decorative hit targets clear of block selection. */
 .editor-styles-wrapper { -webkit-font-smoothing: antialiased; }
-.editor-styles-wrapper .aeriqora-eyebrow { display: inline-flex; align-items: center; gap: .625rem; font-size: .75rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--wp--preset--color--accent); }
-.editor-styles-wrapper .aeriqora-card { border: 1px solid var(--wp--preset--color--line); border-radius: 1.25rem; background: var(--wp--preset--color--surface); }
-.editor-styles-wrapper .aeriqora-hero-visual img, .editor-styles-wrapper .aeriqora-image-rounded img { border-radius: 1.5rem; }
-.editor-styles-wrapper .aeriqora-project__media { overflow: clip; border-radius: 1.5rem; }
-.editor-styles-wrapper .aeriqora-project img { border-radius: 1.5rem; }
-/* The clickable overlay, the arrow chip and hover motion belong to the front
-   end only; in the editor they would swallow pointer events when selecting. */
-.editor-styles-wrapper .aeriqora-project h3 a::after { content: none; }
-.editor-styles-wrapper .aeriqora-project::after { content: none; }
+.editor-styles-wrapper .aeriqora-project :is(h2,h3) a::after,
+.editor-styles-wrapper .aeriqora-post > li .wp-block-post-title a::after,
+.editor-styles-wrapper .aeriqora-related-posts > li .aeriqora-related-heading a::after { content: none; }
 .editor-styles-wrapper .aeriqora-project:focus-within { outline: none; }
-.editor-styles-wrapper .aeriqora-project:hover img { transform: none; }
+.editor-styles-wrapper .aeriqora-project:has(:is(h2,h3) a[href]):is(:hover, :focus-within) img { transform: none; }

@@ -3,16 +3,26 @@
  * Reading aids, related articles and navigation around a single post.
  *
  * Everything here stays inside the native block pipeline: the related list is
- * an ordinary Query Loop, previous/next links are core blocks, and the small
- * dynamic blocks live in the blocks directory. PHP only supplies the query
- * context, the numbered pagination markup and two progressive-enhancement
- * scripts.
+ * an ordinary Query Loop and previous/next links are core blocks.
  *
  * @package Aeriqora
  */
 
 if ( ! defined( 'ABSPATH' ) ) {
 	exit;
+}
+
+/**
+ * Use the same taxonomy for the visibility check and the related post list.
+ * Term lookups can return WP_Error instead of a list of IDs.
+ */
+function aeriqora_related_terms( $post_id ) {
+	$categories = wp_get_post_categories( $post_id );
+	if ( is_array( $categories ) && $categories ) {
+		return array( 'category__in' => $categories );
+	}
+	$tags = wp_get_post_tags( $post_id, array( 'fields' => 'ids' ) );
+	return is_array( $tags ) && $tags ? array( 'tag__in' => $tags ) : array();
 }
 
 /**
@@ -46,15 +56,8 @@ function aeriqora_related_query_vars( $query, $block, $page ) {
 	}
 	$query['post__not_in']       = array_merge( (array) ( $query['post__not_in'] ?? array() ), array( $post_id ) );
 	$query['ignore_sticky_posts'] = true;
-	$tax_query                    = isset( $query['tax_query'] ) && is_array( $query['tax_query'] ) ? $query['tax_query'] : array();
-	if ( empty( $tax_query ) ) {
-		$categories = wp_get_post_categories( $post_id );
-		$tags       = wp_get_post_tags( $post_id, array( 'fields' => 'ids' ) );
-		if ( $categories ) {
-			$query['category__in'] = $categories;
-		} elseif ( $tags ) {
-			$query['tag__in'] = $tags;
-		}
+	if ( empty( $query['tax_query'] ) && empty( $query['category__in'] ) && empty( $query['tag__in'] ) ) {
+		$query = array_merge( $query, aeriqora_related_terms( $post_id ) );
 	}
 	$count = aeriqora_explicit_choice( 'single_related_count', array( '3', '6' ) );
 	if ( null !== $count ) {
@@ -77,8 +80,9 @@ add_filter( 'query_loop_block_query_vars', 'aeriqora_related_query_vars', 10, 3 
 function aeriqora_related_has_posts( $post_id ) {
 	static $cache = array();
 	$post_id      = (int) $post_id;
-	if ( isset( $cache[ $post_id ] ) ) {
-		return $cache[ $post_id ];
+	$key          = get_current_blog_id() . ':' . $post_id;
+	if ( isset( $cache[ $key ] ) ) {
+		return $cache[ $key ];
 	}
 	$args = array(
 		'post_type'           => 'post',
@@ -89,15 +93,8 @@ function aeriqora_related_has_posts( $post_id ) {
 		'ignore_sticky_posts' => true,
 		'post__not_in'        => array( $post_id ),
 	);
-	$categories = wp_get_post_categories( $post_id );
-	$tags       = wp_get_post_tags( $post_id, array( 'fields' => 'ids' ) );
-	if ( $categories ) {
-		$args['category__in'] = $categories;
-	} elseif ( $tags ) {
-		$args['tag__in'] = $tags;
-	}
-	$cache[ $post_id ] = (bool) get_posts( $args );
-	return $cache[ $post_id ];
+	$cache[ $key ] = (bool) get_posts( $args + aeriqora_related_terms( $post_id ) );
+	return $cache[ $key ];
 }
 
 /**
@@ -148,7 +145,8 @@ function aeriqora_related_title_attributes( $block ) {
 	if ( 'core/heading' !== ( $block['blockName'] ?? '' ) || ! aeriqora_block_has_class( $block, 'aeriqora-related-title' ) ) {
 		return $block;
 	}
-	$title = trim( (string) get_theme_mod( 'aeriqora_single_related_title', '' ) );
+	$title = get_theme_mod( 'aeriqora_single_related_title', '' );
+	$title = is_string( $title ) ? trim( $title ) : '';
 	if ( '' === $title || empty( $block['innerContent'][0] ) || ! is_string( $block['innerContent'][0] ) ) {
 		return $block;
 	}
@@ -231,7 +229,7 @@ function aeriqora_reading_scripts() {
 	if ( ! is_singular( 'post' ) ) {
 		return;
 	}
-	if ( ! aeriqora_option( 'single_reading_progress' ) ) {
+	if ( ! aeriqora_option( 'single_reading_progress' ) || post_password_required() ) {
 		return;
 	}
 	wp_enqueue_script(
@@ -255,11 +253,11 @@ add_action( 'wp_enqueue_scripts', 'aeriqora_reading_scripts', 30 );
  * @return string
  */
 function aeriqora_append_reading_time( $content, $block ) {
-	if ( ! aeriqora_block_has_class( $block, 'aeriqora-has-reading-time' ) || ! is_singular( 'post' ) || ! aeriqora_option( 'single_reading_time' ) ) {
+	if ( '' === trim( $content ) || ! aeriqora_block_has_class( $block, 'aeriqora-has-reading-time' ) || ! is_singular( 'post' ) || ! aeriqora_option( 'single_reading_time' ) ) {
 		return $content;
 	}
 	$post = get_post();
-	if ( ! $post instanceof WP_Post ) {
+	if ( ! $post instanceof WP_Post || post_password_required( $post ) ) {
 		return $content;
 	}
 	$text = strip_shortcodes( (string) $post->post_content );
@@ -288,29 +286,40 @@ add_filter( 'render_block_core/post-date', 'aeriqora_append_reading_time', 10, 2
  * @return string
  */
 function aeriqora_append_comment_count( $content, $block ) {
-	if ( ! aeriqora_option( 'comment_count' ) ) {
+	// Keep explicitly enabled counts on custom date blocks, but leave unrelated
+	// dates alone by default. Never revive a date hidden by render_block.
+	if ( '' === trim( $content ) || ! aeriqora_option( 'comment_count' ) ) {
+		return $content;
+	}
+	if ( ! aeriqora_block_has_class( $block, 'aeriqora-has-comment-count' )
+		&& ! aeriqora_block_has_class( $block, 'aeriqora-archive-date' )
+		&& ! aeriqora_block_has_class( $block, 'aeriqora-single-date' )
+		&& ! get_theme_mod( 'aeriqora_comment_count', false ) ) {
 		return $content;
 	}
 	$count = (int) get_comments_number();
-	if ( $count < 1 ) {
+	if ( $count < 1 || post_password_required() ) {
 		return $content;
 	}
-	$text = get_comments_number_text();
-	$link = get_permalink() . '#comments';
-	$tag  = sprintf(
-		'<a class="aeriqora-meta aeriqora-comment-count" href="%s" aria-label="%s">%s</a>',
-		esc_url( $link ),
-		esc_attr(
-			sprintf(
-				/* translators: %s: number of comments. */
-				__( 'Comments: %s', 'aeriqora' ),
-				number_format_i18n( $count )
-			)
-		),
-		esc_html( $text )
-	);
+	$text = esc_html( get_comments_number_text() );
+	$link = aeriqora_option( 'single_comments' ) ? esc_url( get_comments_link() ) : '';
+	if ( '' === $link ) {
+		$tag = '<span class="aeriqora-meta aeriqora-comment-count">' . $text . '</span>';
+	} else {
+		$label = sprintf(
+			/* translators: %s: number of comments. */
+			__( 'Comments: %s', 'aeriqora' ),
+			number_format_i18n( $count )
+		);
+		$tag = sprintf(
+			'<a class="aeriqora-meta aeriqora-comment-count" href="%s" aria-label="%s">%s</a>',
+			$link,
+			esc_attr( $label ),
+			$text
+		);
+	}
 	if ( 1 === preg_match( '#</div>\s*$#', (string) $content ) ) {
-		return preg_replace( '#</div>\s*$#', $tag . '</div>', (string) $content, 1 );
+		return substr( $content, 0, strrpos( $content, '</div>' ) ) . $tag . '</div>';
 	}
 	return $content . $tag;
 }

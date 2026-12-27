@@ -2,14 +2,14 @@
 # This file is distributed under the GNU General Public License v2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Aeriqora 2.3.2\n"
+"Project-Id-Version: Aeriqora 2.5.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/theme/aeriqora\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-12-14T09:50:01+00:00\n"
+"POT-Creation-Date: 2026-12-27T09:00:00+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: aeriqora\n"
@@ -553,7 +553,7 @@ msgid "Category labels on cards"
 msgstr ""
 
 #: inc/customizer.php:277
-msgid "Shows the first category of each entry as a small pill above its title."
+msgid "Shows links to the categories assigned to each post."
 msgstr ""
 
 #: inc/customizer.php:278
@@ -641,7 +641,7 @@ msgid "Hospitality · Strategy, identity, website"
 msgstr ""
 
 #: inc/patterns.php:27
-msgid "Nord identity: a modular blue and cream architectural composition"
+msgid "A navy Nord guest book with a brass room key and a coastal photograph"
 msgstr ""
 
 #: inc/patterns.php:30
@@ -653,7 +653,7 @@ msgid "Product · Identity, art direction, digital"
 msgstr ""
 
 #: inc/patterns.php:32
-msgid "Forma identity: sculptural terracotta shapes and editorial typography"
+msgid "A terracotta pitcher and dish with a peach box bearing the Forma wordmark"
 msgstr ""
 
 #: inc/patterns.php:35
@@ -665,7 +665,7 @@ msgid "Community · Brand platform, website"
 msgstr ""
 
 #: inc/patterns.php:37
-msgid "Kile identity: green organic lines and a warm circular motif"
+msgid "A lime green Kile market bag with fresh mandarins"
 msgstr ""
 
 #: inc/post-extras.php:208
@@ -707,7 +707,7 @@ msgid "A full about page with principles, an introduction and an invitation."
 msgstr ""
 
 #: patterns/about.php:13
-msgid "An abstract studio landscape of intersecting open spaces"
+msgid "Blue arches, paper samples and a long oak worktable in the studio"
 msgstr ""
 
 #: patterns/about.php:14
@@ -909,12 +909,8 @@ msgstr ""
 msgid "Write to us"
 msgstr ""
 
-#: patterns/footer.php:24
-msgid "Yekaterinburg · Working worldwide"
-msgstr ""
-
-#: patterns/footer.php:27
-msgid "Your studio. Built with WordPress."
+#: patterns/footer.php:29
+msgid "Built with WordPress."
 msgstr ""
 
 #: patterns/footer.php:27
@@ -947,7 +943,7 @@ msgstr ""
 
 #: patterns/hero.php
 msgctxt "Pattern description"
-msgid "A spacious editorial introduction with an original geometric illustration."
+msgid "A studio introduction with a view of the sea through a cobalt arch."
 msgstr ""
 
 #: patterns/hero.php:15
@@ -959,7 +955,7 @@ msgid "Independent design studio"
 msgstr ""
 
 #: patterns/hero.php:22
-msgid "We shape clear brands and digital experiences for people building a more thoughtful world."
+msgid "We design identities, packaging and websites for independent brands."
 msgstr ""
 
 #: patterns/hero.php:24
@@ -971,7 +967,7 @@ msgid "Meet the studio"
 msgstr ""
 
 #: patterns/hero.php:29
-msgid "Abstract composition of airy spaces, soft light and cobalt forms"
+msgid "A cobalt arch framing the sea beside a sunlit staircase and a mirrored sphere"
 msgstr ""
 
 #: patterns/hero.php:34
@@ -979,7 +975,7 @@ msgid "Strategy · Identity · Digital"
 msgstr ""
 
 #: patterns/hero.php:35
-msgid "Small team. Senior attention. Lasting partnerships."
+msgid "Work directly with the designers on your project."
 msgstr ""
 
 #: patterns/home.php
@@ -1006,7 +1002,7 @@ msgid "Ideas in progress."
 msgstr ""
 
 #: patterns/journal-header.php:11
-msgid "Notes on design, collaboration and making digital things a little more human."
+msgid "Studio notes on typography, identity and the decisions behind our projects."
 msgstr ""
 
 #: patterns/latest-posts.php
@@ -1041,11 +1037,11 @@ msgid "No results"
 msgstr ""
 
 #: patterns/no-results.php:14
-msgid "Nothing here just yet."
+msgid "No posts found"
 msgstr ""
 
 #: patterns/no-results.php:14
-msgid "Try a different search or explore the latest entries in the journal."
+msgid "Try a different word or browse the journal."
 msgstr ""
 
 #: patterns/no-results.php:14
@@ -1058,11 +1054,11 @@ msgid "Page not found"
 msgstr ""
 
 #: patterns/not-found.php:11
-msgid "A little too much space."
+msgid "Page not found"
 msgstr ""
 
 #: patterns/not-found.php:11
-msgid "The page you’re looking for has moved or no longer exists. Try a search, or return to the beginning."
+msgid "The address may have changed. Search the site or go back to the homepage."
 msgstr ""
 
 #: patterns/not-found.php:11
@@ -1231,10 +1227,6 @@ msgstr ""
 msgid "Projects section"
 msgstr ""
 
-#: patterns/projects.php:18
-msgid "A few things we’ve shaped."
-msgstr ""
-
 #: patterns/projects.php:19
 msgid "View all projects"
 msgstr ""
@@ -1275,7 +1267,7 @@ msgid "Clarity at every step."
 msgstr ""
 
 #: patterns/services.php:16
-msgid "From the first useful question to the final considered detail, we bring strategy and design together. One team, no handoffs into the unknown."
+msgid "We start with your audience and your brief. The same team takes the work from the first sketch to a working site."
 msgstr ""
 
 #: patterns/services.php:19
@@ -1379,7 +1371,7 @@ msgid "Testimonial section"
 msgstr ""
 
 #: patterns/testimonial.php:14
-msgid "A shared perspective"
+msgid "Client feedback"
 msgstr ""
 
 #: patterns/testimonial.php:15
@@ -1396,7 +1388,7 @@ msgid "Search introduction"
 msgstr ""
 
 #: patterns/utilities.php:11
-msgid "Search the journal…"
+msgid "Search all pages and posts…"
 msgstr ""
 
 #: theme.json

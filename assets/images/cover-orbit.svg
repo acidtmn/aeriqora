@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 480">
+  <defs>
+    <linearGradient id="dawn" x2=".4" y2="1"><stop stop-color="#ffdba7"/><stop offset="1" stop-color="#e88462"/></linearGradient>
+    <pattern id="lines" width="9" height="12" patternUnits="userSpaceOnUse"><path d="M0 1H9" stroke="#ffe3bb" stroke-width="3"/></pattern>
+  </defs>
+  <path fill="url(#dawn)" d="M0 0h720v480H0z"/>
+  <circle fill="#c54222" cx="365" cy="238" r="184"/>
+  <path fill="#752629" d="M181 238h368a184 184 0 0 1-368 0"/>
+  <path fill="url(#lines)" d="M181 238h368a184 184 0 0 1-368 0"/>
+  <g transform="rotate(-24 360 235)" fill="none" stroke="#282330">
+    <ellipse cx="360" cy="235" rx="329" ry="80" stroke-width="3"/>
+    <ellipse cx="360" cy="235" rx="300" ry="64" stroke-width="2"/>
+    <ellipse cx="360" cy="235" rx="279" ry="48" stroke-width="1.5"/>
+  </g>
+  <path fill="#c54222" d="M181 238a184 184 0 0 1 368 0z"/>
+  <circle cx="565" cy="215" r="43" fill="#fff1c7"/>
+  <circle cx="101" cy="280" r="12" fill="#242135"/>
+</svg>

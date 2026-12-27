@@ -51,13 +51,15 @@ add_action( 'init', 'aeriqora_disable_emoji' );
 /**
  * Preload the local fonts that the active typography actually uses.
  *
- * Manrope is the body font in every preset, so it is always preloaded. Prata is
- * only needed when a serif heading scheme is active, either through the theme
- * setting or through a Global Styles font choice, so it is preloaded only then.
+ * Explicit system presets use neither bundled font. Prata is only needed
+ * for serif headings, selected in the Customizer or in Global Styles.
  *
  * @return void
  */
 function aeriqora_preload_fonts() {
+	if ( in_array( aeriqora_option( 'font_scheme' ), array( 'system', 'system-serif' ), true ) ) {
+		return;
+	}
 	$fonts = array( 'manrope-variable.woff2' );
 	if ( aeriqora_uses_serif_headings() ) {
 		$fonts[] = 'prata-regular.woff2';
@@ -81,8 +83,9 @@ add_action( 'wp_head', 'aeriqora_preload_fonts', 1 );
  * @return bool
  */
 function aeriqora_uses_serif_headings() {
-	if ( 'serif' === get_theme_mod( 'aeriqora_font_scheme', 'global' ) ) {
-		return true;
+	$scheme = aeriqora_option( 'font_scheme' );
+	if ( in_array( $scheme, array( 'sans', 'serif', 'system', 'system-serif' ), true ) ) {
+		return 'serif' === $scheme;
 	}
 	if ( ! class_exists( 'WP_Theme_JSON_Resolver' ) ) {
 		return false;
@@ -92,19 +95,16 @@ function aeriqora_uses_serif_headings() {
 		return false;
 	}
 	$data = $user_data->get_data();
-	if ( ! isset( $data['styles']['elements']['heading']['typography']['fontFamily'] ) ) {
-		return false;
-	}
-	$family = (string) $data['styles']['elements']['heading']['typography']['fontFamily'];
+	$family = $data['styles']['elements']['heading']['typography']['fontFamily'] ?? '';
 
-	return false !== stripos( $family, 'prata' );
+	return is_string( $family ) && false !== stripos( $family, 'prata' );
 }
 
 /**
- * Give bundled content images useful loading priorities.
+ * Reserve space for bundled images and prioritise the studio introduction.
  *
  * The hero illustration is the usual largest contentful paint element, while
- * project artwork sits far below the fold. Core adds these attributes for
+ * project artwork often appears lower on the page. Core adds dimensions for
  * media library attachments; bundled theme illustrations need the same care.
  *
  * @param string $image         Image tag HTML.
@@ -118,11 +118,32 @@ function aeriqora_content_image_attributes( $image, $context, $attachment_id ) {
 	if ( ! $processor->next_tag( 'img' ) ) {
 		return $image;
 	}
-	$src = (string) $processor->get_attribute( 'src' );
-	if ( false !== strpos( $src, '/assets/images/studio-hero.svg' ) ) {
+	$src    = (string) $processor->get_attribute( 'src' );
+	$prefix = get_template_directory_uri() . '/assets/images/';
+	if ( 0 !== strpos( $src, $prefix ) ) {
+		return $image;
+	}
+
+	// Use intrinsic pixels only when both dimensions are absent. The Image
+	// block keeps its own crop, user sizing and responsive layout.
+	$file  = preg_split( '/[?#]/', substr( $src, strlen( $prefix ) ), 2 )[0];
+	$sizes = array(
+		'studio-hero.webp'   => array( 1254, 1254 ),
+		'about-studio.webp'  => array( 1774, 887 ),
+		'project-nord.webp'  => array( 1024, 768 ),
+		'project-forma.webp' => array( 1024, 768 ),
+		'project-kile.webp'  => array( 1024, 768 ),
+	);
+	if ( isset( $sizes[ $file ] ) && null === $processor->get_attribute( 'width' ) && null === $processor->get_attribute( 'height' ) ) {
+		$processor->set_attribute( 'width', (string) $sizes[ $file ][0] );
+		$processor->set_attribute( 'height', (string) $sizes[ $file ][1] );
+	}
+	if ( in_array( $file, array( 'studio-hero.svg', 'studio-hero.webp' ), true ) ) {
 		$processor->set_attribute( 'loading', 'eager' );
 		$processor->set_attribute( 'fetchpriority', 'high' );
-	} elseif ( false !== strpos( $src, '/assets/images/project-' ) ) {
+	} elseif ( preg_match( '/^project-(nord|forma|kile)\.(webp|svg)$/D', $file )
+		&& null === $processor->get_attribute( 'loading' )
+		&& 'high' !== strtolower( (string) $processor->get_attribute( 'fetchpriority' ) ) ) {
 		$processor->set_attribute( 'loading', 'lazy' );
 	}
 	return $processor->get_updated_html();

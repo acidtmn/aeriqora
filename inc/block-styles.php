@@ -58,7 +58,7 @@ function aeriqora_register_block_styles() {
 				),
 				'border'   => array(
 					'color'  => 'var:preset|color|line',
-					'radius' => '24px',
+					'radius' => 'var(--wp--custom--corner--panel)',
 					'style'  => 'solid',
 					'width'  => '1px',
 				),
@@ -79,7 +79,7 @@ function aeriqora_register_block_styles() {
 			'label'      => _x( 'Contrast section', 'Style variation name', 'aeriqora' ),
 			'style_data' => array(
 				'color'    => array( 'background' => $night, 'text' => $night_text ),
-				'border'   => array( 'radius' => '24px' ),
+				'border'   => array( 'radius' => 'var(--wp--custom--corner--panel)' ),
 				'spacing'  => array( 'padding' => array_fill_keys( $sides, 'var:preset|spacing|60' ) ),
 				'elements' => array(
 					'heading' => array( 'color' => array( 'text' => $night_text ) ),

@@ -19,9 +19,8 @@
 .wp-block-comment-template li.comment > .aeriqora-comment {
   padding: clamp(1.125rem, 2.5vw, 1.625rem);
   border: 1px solid var(--wp--preset--color--line);
-  border-radius: 1.25rem;
+  border-radius: var(--wp--custom--corner--panel);
   background: var(--wp--preset--color--surface);
-  box-shadow: 0 8px 24px rgba(24, 34, 55, .035);
 }
 .wp-block-comment-template li.comment > .aeriqora-comment > * {
   margin-block-start: 0;
@@ -40,7 +39,7 @@
 .wp-block-comment-template ol li.comment > .aeriqora-comment {
   background: var(--wp--preset--color--soft);
   border-color: transparent;
-  border-radius: 1rem;
+  border-radius: var(--wp--custom--corner--panel);
   box-shadow: none;
 }
 .wp-block-comment-template ol ol li.comment > .aeriqora-comment {
@@ -67,7 +66,7 @@
 }
 .wp-block-comment-author-name a { text-decoration: none; }
 .wp-block-comment-author-name a:hover { color: var(--wp--preset--color--accent); }
-.wp-block-comment-date { font-size: .75rem; line-height: 1.5; }
+.wp-block-comment-date { font-size: .8125rem; line-height: 1.5; }
 .wp-block-comment-date a { color: var(--wp--preset--color--muted); }
 .wp-block-comment-date a:hover { color: var(--wp--preset--color--accent); }
 .wp-block-avatar:not(:has(img)) { display: none; }
@@ -87,7 +86,7 @@
   display: inline-flex;
   margin-block-end: .75rem;
   padding: .3rem .65rem;
-  border-radius: .5rem;
+  border-radius: var(--wp--custom--corner--control);
   background: var(--wp--preset--color--accent-soft);
   color: var(--wp--preset--color--accent);
   font-size: .8125rem;
@@ -101,7 +100,7 @@
   min-block-size: 44px;
   box-sizing: border-box;
   padding: .5rem .875rem;
-  border-radius: 999px;
+  border-radius: var(--wp--custom--corner--control);
   font-size: .8125rem;
   font-weight: 600;
   line-height: 1.25;
@@ -135,7 +134,7 @@
   box-sizing: border-box;
   padding: .5rem .75rem;
   border: 1px solid transparent;
-  border-radius: 999px;
+  border-radius: var(--wp--custom--corner--control);
   color: var(--wp--preset--color--muted);
   font-size: .875rem;
   font-weight: 600;
@@ -151,7 +150,7 @@
   margin-block-start: var(--wp--preset--spacing--50);
   padding: clamp(1.25rem, 3vw, 2rem);
   border: 1px solid var(--wp--preset--color--line);
-  border-radius: 1.5rem;
+  border-radius: var(--wp--custom--corner--panel);
   background: var(--wp--preset--color--surface);
 }
 .comment-reply-title {
@@ -185,7 +184,7 @@
   min-block-size: 52px;
   box-sizing: border-box;
   border: 1px solid var(--wp--preset--color--muted);
-  border-radius: .875rem;
+  border-radius: var(--wp--custom--corner--control);
   padding: .875rem 1rem;
   color: var(--wp--preset--color--ink);
   background: var(--wp--preset--color--paper);
@@ -234,7 +233,7 @@
   min-block-size: 52px;
   padding: .875rem 1.5rem;
   border: 0;
-  border-radius: 999px;
+  border-radius: var(--wp--custom--corner--control);
   cursor: pointer;
   font: inherit;
   font-size: .9375rem;
@@ -248,9 +247,9 @@
   .comment-form { grid-template-columns: minmax(0, 1fr); }
   .comment-form > p { grid-column: 1; }
   .wp-block-comment-template ol { margin-inline-start: .25rem; padding-inline-start: .625rem; }
-  .wp-block-comment-template li.comment > .aeriqora-comment { padding: 1rem; border-radius: 1rem; }
+  .wp-block-comment-template li.comment > .aeriqora-comment { padding: 1rem; border-radius: var(--wp--custom--corner--panel); }
   .wp-block-comments-pagination-next { margin-inline-start: 0; }
-  .wp-block-post-comments-form { padding: 1.125rem; border-radius: 1.25rem; }
+  .wp-block-post-comments-form { padding: 1.125rem; border-radius: var(--wp--custom--corner--panel); }
   .comment-form .form-submit .wp-element-button { inline-size: 100%; }
 }
 @media (prefers-reduced-motion: reduce) {

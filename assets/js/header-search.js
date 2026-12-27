@@ -6,43 +6,48 @@
  * focus when the panel opens, and Escape or a click outside closes it.
  */
 ( function () {
-	var root = document.querySelector( '.aeriqora-search' );
-	if ( ! root ) {
+	'use strict';
+
+	var panels = document.querySelectorAll( 'details.aeriqora-search' );
+	if ( ! panels.length ) {
 		return;
 	}
 
-	var field = root.querySelector( 'input[type="search"], input[name="s"]' );
-
-	function close() {
-		if ( root.open ) {
-			root.open = false;
-			var summary = root.querySelector( 'summary' );
-			if ( summary ) {
-				summary.focus( { preventScroll: true } );
+	panels.forEach( function ( panel ) {
+		var field = panel.querySelector( 'input[type="search"], input[name="s"]' );
+		panel.addEventListener( 'toggle', function () {
+			if ( ! panel.open || ! field ) {
+				return;
 			}
-		}
-	}
-
-	root.addEventListener( 'toggle', function () {
-		if ( ! root.open || ! field ) {
-			return;
-		}
-		// The browser focuses <summary> as part of the click itself, so the
-		// field is focused on the next frame to win that race.
-		requestAnimationFrame( function () {
-			field.focus( { preventScroll: true } );
+			// The user may have already dismissed the panel before the next frame.
+			requestAnimationFrame( function () {
+				if ( panel.open ) {
+					field.focus( { preventScroll: true } );
+				}
+			} );
 		} );
 	} );
 
 	document.addEventListener( 'keydown', function ( event ) {
-		if ( 'Escape' === event.key && root.open ) {
-			close();
+		if ( 'Escape' !== event.key ) {
+			return;
 		}
+		panels.forEach( function ( panel ) {
+			if ( panel.open ) {
+				panel.open = false;
+				var summary = panel.querySelector( 'summary' );
+				if ( summary ) {
+					summary.focus( { preventScroll: true } );
+				}
+			}
+		} );
 	} );
 
 	document.addEventListener( 'click', function ( event ) {
-		if ( root.open && ! root.contains( event.target ) ) {
-			root.open = false;
-		}
+		panels.forEach( function ( panel ) {
+			if ( panel.open && ! panel.contains( event.target ) ) {
+				panel.open = false;
+			}
+		} );
 	} );
 }() );

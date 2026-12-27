@@ -274,7 +274,7 @@ function aeriqora_theme_customize( $wp_customize ) {
 	aeriqora_customize_select( $wp_customize, 'archive_pagination', 'aeriqora_archives', __( 'Pagination style', 'aeriqora' ), array( 'arrows' => __( 'Previous and next arrows', 'aeriqora' ), 'numbers' => __( 'Numbered pages', 'aeriqora' ) ), __( 'Numbered pages show the current page and its neighbours, with keyboard-friendly links.', 'aeriqora' ) );
 	aeriqora_customize_checkbox( $wp_customize, 'archive_featured', 'aeriqora_archives', __( 'Featured images', 'aeriqora' ) );
 	aeriqora_customize_checkbox( $wp_customize, 'archive_date', 'aeriqora_archives', __( 'Publication dates', 'aeriqora' ) );
-	aeriqora_customize_checkbox( $wp_customize, 'archive_category', 'aeriqora_archives', __( 'Category labels on cards', 'aeriqora' ), __( 'Shows the first category of each entry as a small pill above its title.', 'aeriqora' ) );
+	aeriqora_customize_checkbox( $wp_customize, 'archive_category', 'aeriqora_archives', __( 'Category labels on cards', 'aeriqora' ), __( 'Shows links to the categories assigned to each post.', 'aeriqora' ) );
 	aeriqora_customize_checkbox( $wp_customize, 'archive_excerpt', 'aeriqora_archives', __( 'Post excerpts', 'aeriqora' ) );
 
 	$footer_url = add_query_arg( array( 'postType' => 'wp_template_part', 'postId' => get_stylesheet() . '//footer', 'canvas' => 'edit' ), admin_url( 'site-editor.php' ) );

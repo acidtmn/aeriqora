@@ -10,13 +10,13 @@
   background: color-mix(in srgb, var(--wp--preset--color--paper) 86%, transparent);
   -webkit-backdrop-filter: blur(14px);
   backdrop-filter: blur(14px);
-  box-shadow: 0 8px 30px color-mix(in srgb, var(--wp--preset--color--ink) 5%, transparent);
 }
 @media (prefers-reduced-transparency: reduce) {
   .aeriqora-header-sticky .wp-site-blocks > header { background: var(--wp--preset--color--paper); -webkit-backdrop-filter: none; backdrop-filter: none; }
 }
 .admin-bar.aeriqora-header-sticky .wp-site-blocks > header { inset-block-start: 32px; }
 .aeriqora-header-bordered .wp-site-blocks > header { border-block-end: 1px solid var(--wp--preset--color--line); }
+.aeriqora-header-bordered .aeriqora-site-header { border-block-end: 0; }
 .aeriqora-header-compact .aeriqora-site-header { padding-block: 1rem !important; }
 .aeriqora-footer-compact .aeriqora-footer-inner { padding-block: var(--wp--preset--spacing--50) !important; }
 .aeriqora-footer-compact .aeriqora-footer-inner > .wp-block-columns { gap: var(--wp--preset--spacing--40); }

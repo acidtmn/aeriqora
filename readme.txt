@@ -4,9 +4,9 @@ Contributors: kodalexandrova
 Author: Kirill Aleksandrov
 Author URI: https://kodalexandrova.ru/
 Requires at least: 6.6
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 2.3.2
+Stable tag: 2.5.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -26,7 +26,7 @@ GPLv2 or later and works with WordPress's built-in editor.
 Native article styling covers lists, quotations and captions, galleries, media
 and text, tables, code, details and accordions, embeds, files and footnotes.
 Threaded comments, replies, pagination and the comment form use the same
-considered card-and-spacing system, including with the Night Air palette.
+spacing and colours as the article, including with the Night Air palette.
 
 Articles can also show an estimated reading time, a thin reading-progress line,
 previous/next navigation cards, related articles and an author card. Each
@@ -34,18 +34,19 @@ element is an ordinary editable block or a theme setting, and every one can be
 turned off. Archive pages offer arrow or numbered pagination, and printing an
 article leaves just the article itself.
 
-Categories and tags use one pill treatment across archive cards, the article
-header and the tag cloud. The header can carry a search icon that opens a
-compact search field, and the search, archive and 404 templates keep their own
-editable forms.
+Categories and tags use the accent colour on archive cards and article pages.
+The header search icon opens a compact search field. Search results and the
+404 page also include editable Search blocks.
 
 = Style presets =
 
-Aeriqora ships four colour palettes and four typography schemes as Global Style
-variations. Open Appearance → Editor → Styles to switch a preset, then adjust
-any colour, font size, spacing or block style directly in the editor. The
-variations are ordinary theme.json data: your own customisations are stored
-separately and survive theme updates.
+Open Appearance → Editor → Styles to try Night Air, Sage, Porcelain and Clay
+or the serif variation. The default Air palette pairs a warm paper background
+with cobalt accents. Customisations made in the editor survive theme updates.
+
+The Customizer also lets you pair any of four palettes with Manrope, Prata
+headings, system sans or system serif. Leave a setting on Default to use your
+Global Styles. An explicit choice takes priority for that setting.
 
 = Section controls =
 
@@ -117,8 +118,8 @@ import demo content or create pages on activation.
 three cards. "Project cards" is the same grid without the heading, ready for a
 portfolio or services page. Each card is an article with one heading link; CSS
 stretches that link over the artwork, so the whole card is clickable while
-keyboard and screen reader users meet a single destination. The arrow on the
-artwork is decorative and hidden from assistive technology. The homepage band
+keyboard and screen reader users meet a single destination. The arrow beside
+the title is decorative and hidden from assistive technology. The homepage band
 behind the cards extends past the text column, so the background never touches
 the cards.
 
@@ -130,10 +131,10 @@ The "Page introduction" pattern opens with the page's level-one heading. Assign
 the "Page with introduction" page template to pages that start with it: that
 template prints no separate page title, so the introduction remains the only
 h1. The default page template keeps showing the title above the content.
-Pattern links follow the matching page address when that page exists. Until you
-create it, buttons and links lead to the home page, project cards show their
-title without a link, and the footer contact link stays hidden. Replace any of
-them with your own destinations whenever you like.
+Pattern links use the published pages available when you insert the pattern.
+Create About, Projects and Contact pages first if you want matching buttons.
+Without a destination, the project title remains plain text and its arrow
+stays hidden. Add or change links directly in the editor.
 
 = Fonts and languages =
 
@@ -145,8 +146,14 @@ can be used independently of the theme.
 
 = Images =
 
-All bundled artwork is original geometric illustration created for Aeriqora. You
-may replace it using the Image block.
+Studio home, Studio about and the project cards use local WebP artwork.
+Select an Image block and choose Replace to use your own work. Pages created
+with older versions keep their original illustrations.
+
+Journal cards with no featured image display a decorative illustration.
+Set a featured image on the post to replace it, or turn off featured images
+in the archive settings to hide both. The illustrations do not change your
+posts, media library, feeds or social sharing images.
 
 = Privacy =
 
@@ -170,6 +177,18 @@ Discussion.
    typography preset.
 
 The theme creates no pages, posts, menus or settings on activation.
+
+To reproduce the studio layout shown in the screenshot, create a page and
+insert the Studio home pattern from the Aeriqora full-page patterns. Publish
+it and choose it as your static homepage under Settings → Reading. Select a
+separate empty page for posts if you want a journal. The default latest-posts
+homepage shows your posts as soon as you activate the theme.
+
+For the links in the screenshot, publish About, Projects and Contact pages
+with the slugs about, projects and contact before inserting Studio home.
+Add the pages to your navigation and enable the header action in the
+Customizer. Without those pages, optional links are omitted. You can edit
+the buttons and their destinations in the block editor.
 
 == Frequently Asked Questions ==
 
@@ -197,6 +216,25 @@ Yes. Aeriqora is licensed under the GNU GPL v2 or later, so it can be used on
 unlimited sites.
 
 == Changelog ==
+
+= 2.5.0 =
+* Reserve space for the five bundled WebP images to reduce layout shifts.
+* Reworked the studio, portfolio, journal, articles and archives with shared
+  spacing, typography and colour settings for the editor and front end.
+* Improved keyboard focus, small-screen navigation, search, comments and
+  layouts for long titles, translated labels and missing content.
+* Retained all existing illustration paths, settings and template names.
+
+= 2.4.0 =
+* Added a new set of local studio and portfolio images. Existing pages retain
+  their original SVG artwork.
+* Added six decorative illustrations for cards without featured images and
+  a full-width layout for a single journal entry.
+* Updated the header search label, small-screen navigation and 404 search form.
+  The footer uses the site's own name and tagline.
+* Show project arrows only on linked cards. Full-page patterns omit the
+  contact section when no contact page is available.
+* Separate previous and next arrows from the numbered archive setting.
 
 = 2.3.2 =
 
@@ -338,8 +376,17 @@ PARTICULAR PURPOSE. See the GNU General Public License for more details.
 
 * Manrope — Copyright 2018 The Manrope Project Authors (https://github.com/googlefonts/manrope), SIL Open Font License 1.1. License: assets/fonts/manrope-OFL.txt.
 * Prata — Copyright 2011 The Prata Project Authors (https://github.com/cyrealtype/Prata), SIL Open Font License 1.1. License: assets/fonts/prata-OFL.txt.
-* studio-hero.svg, project-nord.svg, project-forma.svg, project-kile.svg,
-about-studio.svg, screenshot.png — original Aeriqora artwork, 2026, GPLv2 or
-later.
+* assets/images/studio-hero.webp, about-studio.webp, project-nord.webp,
+  project-forma.webp and project-kile.webp — created for Aeriqora with
+  OpenAI ImageGen (https://openai.com/policies/terms-of-use/), 2026.
+  Published by Kirill Aleksandrov under GPLv2 or later.
+* assets/images/cover-arch.svg, cover-orbit.svg, cover-hills.svg,
+  cover-folds.svg, cover-tide.svg and cover-stairs.svg — original Aeriqora
+  illustrations, Kirill Aleksandrov, 2026, GPLv2 or later.
+* assets/images/studio-hero.svg, project-nord.svg, project-forma.svg,
+  project-kile.svg and about-studio.svg — original Aeriqora artwork for
+  earlier patterns, Kirill Aleksandrov, 2026, GPLv2 or later.
+* screenshot.png — screenshot of the Studio home pattern using the bundled
+  artwork and fonts, Kirill Aleksandrov, 2026, GPLv2 or later.
 * No remote scripts, images, fonts, frameworks or third-party JavaScript
 libraries are bundled.

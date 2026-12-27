@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 480">
+  <defs>
+    <linearGradient id="day" x2=".3" y2="1"><stop stop-color="#a9cfc6"/><stop offset="1" stop-color="#fff0bc"/></linearGradient>
+    <path id="tree" d="M0 0c-12-8-9-87 0-106C9-87 12-8 0 0z"/>
+  </defs>
+  <path fill="url(#day)" d="M0 0h720v480H0z"/>
+  <circle cx="499" cy="148" r="84" fill="#fff6c8"/>
+  <path fill="#86a784" d="M0 233Q80 129 219 181T512 191 720 152v328H0z"/>
+  <path fill="#547e6e" d="M0 268Q182 178 385 232T720 196v284H0z"/>
+  <path fill="#c0cb71" d="M0 316Q112 329 346 263T720 251v229H0z"/>
+  <path fill="#467450" d="M0 245Q204 216 483 353L720 480H0z"/>
+  <path fill="#fcdf9a" d="M436 480q-123-71 35-127t14-118q168 56 22 123T552 480z"/>
+  <g fill="#103d34"><use href="#tree" x="130" y="248"/><use href="#tree" transform="translate(165 254) scale(1.4)"/><use href="#tree" transform="translate(202 253) scale(.83)"/><use href="#tree" transform="translate(598 276) scale(.88)"/></g>
+  <path fill="#193e37" d="M0 396Q178 395 287 430T600 383L720 317v163H0z"/>
+</svg>

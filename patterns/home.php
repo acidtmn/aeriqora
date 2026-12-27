@@ -15,4 +15,6 @@
 <!-- wp:pattern {"slug":"aeriqora/process"} /-->
 <!-- wp:pattern {"slug":"aeriqora/testimonial"} /-->
 <!-- wp:pattern {"slug":"aeriqora/latest-posts"} /-->
+<?php if ( aeriqora_page_url( 'contact', '' ) ) : ?>
 <!-- wp:pattern {"slug":"aeriqora/call-to-action"} /-->
+<?php endif; ?>
