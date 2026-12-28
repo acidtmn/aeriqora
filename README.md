@@ -2,7 +2,7 @@
 
 A free WordPress block theme for creative studios, portfolios and journals. Build your site in the WordPress Site Editor with editable patterns, four colour palettes and locally hosted Manrope and Prata fonts.
 
-[Download Aeriqora 2.5.0 for WordPress](https://github.com/acidtmn/aeriqora/releases/download/v2.5.0/aeriqora-2.5.0.zip) · [Release notes](https://github.com/acidtmn/aeriqora/releases/tag/v2.5.0) · [Studio page](https://kodalexandrova.ru/products/aeriqora)
+[Download Aeriqora 2.5.1 for WordPress](https://github.com/acidtmn/aeriqora/releases/download/v2.5.1/aeriqora-2.5.1.zip) · [Release notes](https://github.com/acidtmn/aeriqora/releases/tag/v2.5.1) · [Studio page](https://kodalexandrova.ru/products/aeriqora)
 
 ![Aeriqora studio homepage with a cobalt arch overlooking the sea](screenshot.png)
 
@@ -10,7 +10,7 @@ A free WordPress block theme for creative studios, portfolios and journals. Buil
 
 Requires WordPress 6.6 or later and PHP 7.4 or later. The theme includes English and Russian and follows the site language.
 
-1. Download **aeriqora-2.5.0.zip** from the release assets. The automatic source archives are intended for developers.
+1. Download **aeriqora-2.5.1.zip** from the release assets. The automatic source archives are intended for developers.
 2. In WordPress, open **Appearance → Themes → Add New → Upload Theme**.
 3. Choose the ZIP, install it and activate Aeriqora.
 
@@ -24,7 +24,7 @@ Aeriqora — бесплатная блок-тема WordPress для студи�
 
 Для установки нужны WordPress 6.6 или новее и PHP 7.4 или новее. Интерфейс темы доступен на русском и английском. Язык выбирается в настройках WordPress.
 
-1. Скачай [установочный ZIP версии 2.5.0](https://github.com/acidtmn/aeriqora/releases/download/v2.5.0/aeriqora-2.5.0.zip).
+1. Скачай [установочный ZIP версии 2.5.1](https://github.com/acidtmn/aeriqora/releases/download/v2.5.1/aeriqora-2.5.1.zip).
 2. В WordPress открой **Внешний вид → Темы → Добавить тему → Загрузить тему**.
 3. Выбери архив, установи и активируй Aeriqora.
 

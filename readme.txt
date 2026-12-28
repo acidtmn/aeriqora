@@ -1,12 +1,12 @@
 === Aeriqora ===
 Theme URI: https://kodalexandrova.ru/products/aeriqora
-Contributors: kodalexandrova
+Contributors: acidtmn
 Author: Kirill Aleksandrov
 Author URI: https://kodalexandrova.ru/
 Requires at least: 6.6
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 2.5.0
+Stable tag: 2.5.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -216,6 +216,11 @@ Yes. Aeriqora is licensed under the GNU GPL v2 or later, so it can be used on
 unlimited sites.
 
 == Changelog ==
+
+= 2.5.1 =
+* Corrected the WordPress.org contributor username.
+* Improved small headings, table spacing and form controls in classic HTML
+  content on narrow screens.
 
 = 2.5.0 =
 * Reserve space for the five bundled WebP images to reduce layout shifts.
